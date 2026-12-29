@@ -1,0 +1,28 @@
+CÓMO PUBLICAR EL JUEGO PARA TUS COLEGAS
+=======================================
+
+SOLO LA PRIMERA VEZ
+1. Crea una cuenta gratis en https://github.com
+2. Entra en https://github.com/new, ponle un nombre (por ejemplo, viciaos),
+   déjalo en "Public", no marques nada más y dale a "Create repository".
+   Tiene que quedar VACÍO.
+3. Copia la dirección de esa página. Será como
+   https://github.com/tu-nombre/viciaos
+4. En la carpeta del juego, abre Publicar.bat.
+   - Si dice que falta Git, se abre su página: instálalo dándole siempre a Next
+     y vuelve a abrir Publicar.bat.
+   - Pega la dirección cuando te la pida.
+   - Se abre el navegador para que entres en tu cuenta. La primera subida tarda.
+
+CADA VEZ QUE CAMBIES ALGO
+1. Prueba el juego tú.
+2. Abre Publicar.bat y escribe qué hay de nuevo. Ya está.
+
+TUS COLEGAS
+- La primera vez: entran en tu página de GitHub, botón verde "Code",
+  "Download ZIP". Lo descomprimen y abren Game.exe.
+- Después: se actualiza solo al abrir el juego. Las partidas no se tocan.
+
+QUÉ NO SE SUBE
+La carpeta Copia_original, la guía de la historia, las frases de los rivales y los
+archivos de RPG Maker. El resto lo puede ver cualquiera que tenga el enlace.

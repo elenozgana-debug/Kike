@@ -1,0 +1,21 @@
+# Lo que no se sube
+/Copia_original/
+/Plugins/
+/PBS/
+/Herramientas/
+/Actualizacion/
+/Publicar.bat
+/Guia_de_la_historia.txt
+/Frases_de_los_rivales.txt
+/Game.rxproj
+/animmaker.*
+/extendtext.*
+/townmapgen.html
+/selpoint.bmp
+/knownpoint.bmp
+/*.URL
+/*.log
+/errorlog.txt
+/Game*.rxdata
+Thumbs.db
+desktop.ini
