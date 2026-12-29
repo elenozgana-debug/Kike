@@ -1,3 +1,4 @@
+ca5a7cbf	146	0002_000.bin	0	Abrir_servidor.bat
 a0ade08b	21	-	0	Actualizaciones.txt
 47445899	2414926	-	0	Audio/BGM/Abel.ogg
 5132bac0	3181321	-	0	Audio/BGM/Alabasta.ogg
@@ -1238,6 +1239,7 @@ f95a62c4	12899	-	0	Audio/SE/Voltorb Flip level up.ogg
 6471a8eb	9284	-	0	Audio/SE/Voltorb Flip tile.ogg
 924e7d53	12217	-	0	Audio/SE/Vs flash.ogg
 1c1a36e0	11702	-	0	Audio/SE/Vs sword.ogg
+64ca24c6	1471	0002_000.bin	146	Como_combatir_online.txt
 002e2e08	1237	-	0	Como_publicar.txt
 d0ad236b	24400	-	0	Data/abilities.dat
 2dae7a7e	1574	-	0	Data/Actors.rxdata
@@ -1459,7 +1461,7 @@ d2d4fd81	2907	-	0	Data/move2anim.dat
 24f58009	1728	-	0	Data/phone.dat
 2fa9c141	1010091	-	0	Data/PkmnAnimations.rxdata
 458d4f50	1463	-	0	Data/player_metadata.dat
-bd52e370	566975	-	0	Data/PluginScripts.rxdata
+964d1b9a	581012	0002_000.bin	1617	Data/PluginScripts.rxdata
 a3fa20f4	2724	-	0	Data/regional_dexes.dat
 85a8f88f	9093	-	0	Data/ribbons.dat
 982ce170	998932	-	0	Data/Scripts.rxdata
@@ -15022,6 +15024,7 @@ d97d83c6	68333	-	0	Graphics/Trainers/HD_COLEGA_08.png
 0dfe04cd	61298	-	0	Graphics/Trainers/HD_COLEGA_10.png
 770e16ff	117370	-	0	Graphics/Trainers/HD_COLEGA_11.png
 8565a767	66604	-	0	Graphics/Trainers/HD_COLEGA_12.png
+814f0e9f	61181	0002_000.bin	582629	Graphics/Trainers/HD_COLEGA_13.png
 622436da	75895	-	0	Graphics/Trainers/HD_COSPLAYER_CABALLERO.png
 ac4897a3	56322	-	0	Graphics/Trainers/HD_CREADORA_DE_MEMES.png
 9335693f	64049	-	0	Graphics/Trainers/HD_CRISTIANO_RONALDO.png
@@ -15492,6 +15495,7 @@ b276e97c	524	-	0	Graphics/Windowskins/speech ug 1.png
 f37dc04e	961	-	0	Graphics/Windowskins/Windowskin.png
 5226eb99	10408	-	0	mkxp.json
 2bd73f73	758272	-	0	RGSS104E.dll
+ee055641	5832	0002_000.bin	643810	Servidor/servidor.ps1
 a22846c8	4146440	-	0	soundfont.sf2
 eb1dcc7e	8742400	-	0	x64-msvcrt-ruby310.dll
 59a252fd	117248	-	0	zlib1.dll
