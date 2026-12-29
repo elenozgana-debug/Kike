@@ -1461,7 +1461,7 @@ d2d4fd81	2907	-	0	Data/move2anim.dat
 24f58009	1728	-	0	Data/phone.dat
 2fa9c141	1010091	-	0	Data/PkmnAnimations.rxdata
 458d4f50	1463	-	0	Data/player_metadata.dat
-da1e1e51	581018	0003_000.bin	1477	Data/PluginScripts.rxdata
+59871827	581028	0004_000.bin	0	Data/PluginScripts.rxdata
 a3fa20f4	2724	-	0	Data/regional_dexes.dat
 85a8f88f	9093	-	0	Data/ribbons.dat
 982ce170	998932	-	0	Data/Scripts.rxdata
