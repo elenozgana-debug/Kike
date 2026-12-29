@@ -74,10 +74,10 @@ try { $oido.Start() } catch {
 }
 Write-Host "=== SERVIDOR DE COMBATES DE POKEMON VICIAOS ===" -ForegroundColor Cyan
 $dirs = @([Net.Dns]::GetHostAddresses([Net.Dns]::GetHostName()) | Where-Object { $_.AddressFamily -eq "InterNetwork" } | ForEach-Object { "$_" })
-$ham = @($dirs | Where-Object { $_ -like "25.*" })
+$ham = @($dirs | Where-Object { $_ -like "26.*" -or $_ -like "25.*" })
 if ($ham.Count -gt 0) { Write-Host "Diles a tus colegas que pongan esta dirección:  $($ham[0])" -ForegroundColor Yellow }
 else {
-  Write-Host "No veo Hamachi encendido. Ábrelo y mira tu dirección arriba (empieza por 25)." -ForegroundColor Yellow
+  Write-Host "No veo Radmin VPN encendido. Ábrelo y mira tu dirección arriba (empieza por 26)." -ForegroundColor Yellow
   if ($dirs.Count -gt 0) { Write-Host "Si estáis en la misma casa, vale esta:  $($dirs -join '  o  ')" }
 }
 Write-Host "Tú, en este PC, pon:  127.0.0.1"

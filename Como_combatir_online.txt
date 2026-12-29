@@ -2,7 +2,7 @@ CÓMO COMBATIR ENTRE VOSOTROS (ONLINE)
 =====================================
 
 ANTES DE NADA
-- Instalad todos Hamachi y entrad en la misma red.
+- Instalad todos Radmin VPN y entrad en la misma red.
 - Todos tenéis que tener la misma versión del juego. Si el juego os sale como
   "Otra versión", cerradlo y abridlo para que se actualice.
 
@@ -10,13 +10,13 @@ EL QUE HACE DE SERVIDOR (uno solo, el que queráis)
 1. Abre "Abrir_servidor.bat", en la carpeta del juego.
 2. Si Windows pregunta si permites el acceso a la red, marca las dos casillas
    (privadas y públicas) y dale a Permitir.
-3. La ventana te dice tu dirección, que empieza por 25. Pásasela a los demás.
+3. La ventana te dice tu dirección, que empieza por 26. Pásasela a los demás.
 4. No cierres esa ventana mientras jugáis.
 
 DENTRO DEL JUEGO
 1. Menú de pausa > Online.
 2. El que tiene el servidor elige "El servidor está en mi PC".
-   Los demás, "Poner una dirección" y escriben la que empieza por 25.
+   Los demás, "Poner una dirección" y escriben la que empieza por 26.
 3. Salen los que están conectados. Elige a uno y rétale: individual o doble, cada
    uno a su nivel o todos al 50.
 
@@ -27,7 +27,7 @@ QUÉ PASA EN EL COMBATE
 - Si se corta la conexión, el combate no cuenta.
 
 SI NO CONECTA
-- Mira que Hamachi esté encendido en los dos y que el servidor siga abierto.
+- Mira que Radmin VPN esté encendido en los dos y que el servidor siga abierto.
 - El que hace de servidor puede tener el cortafuegos cerrado: en Windows, "Permitir
   una aplicación a través de Firewall", busca Windows PowerShell y marca las dos
   casillas.
