@@ -1377,10 +1377,10 @@ c1c0e6cb	2498	-	0	Data/berry_plants.dat
 99ab02d1	2547	-	0	Data/CommonEvents.rxdata
 f0ef7e24	15220	-	0	Data/encounters.dat
 ec6744dc	541	-	0	Data/Enemies.rxdata
-deab83b6	151539	-	0	Data/items.dat
+abc9e594	151939	0020_000.bin	0	Data/items.dat
 0f79135f	428	-	0	Data/Items.rxdata
 f97a9d6c	4	-	0	Data/map_connections.dat
-61023900	21159	0016_000.bin	0	Data/map_metadata.dat
+7c6cea07	22298	0020_000.bin	151939	Data/map_metadata.dat
 b06f08f4	46114	-	0	Data/Map001.rxdata
 30f3be96	4667	-	0	Data/Map002.rxdata
 e5b56035	4702	-	0	Data/Map003.rxdata
@@ -1550,7 +1550,7 @@ de53f780	5737	-	0	Data/Map160.rxdata
 99fa72f6	5181	-	0	Data/Map167.rxdata
 364385cd	4084	-	0	Data/Map168.rxdata
 648d2265	141968	-	0	Data/Map169.rxdata
-35148efc	58130	0016_000.bin	158427	Data/Map170.rxdata
+d51486c9	61779	0020_000.bin	174237	Data/Map170.rxdata
 cc179710	64301	-	0	Data/Map171.rxdata
 d7958964	73906	-	0	Data/Map172.rxdata
 176b6e27	71703	-	0	Data/Map173.rxdata
@@ -1580,7 +1580,18 @@ c745ae39	7564	-	0	Data/Map196.rxdata
 17e01f6a	9278	-	0	Data/Map197.rxdata
 d17b986b	6164	-	0	Data/Map198.rxdata
 d089887e	8988	-	0	Data/Map199.rxdata
-b54816c0	9161	-	0	Data/MapInfos.rxdata
+241be33f	7355	0020_000.bin	236016	Data/Map200.rxdata
+56bdeefe	15610	0020_000.bin	243371	Data/Map201.rxdata
+52d33a55	17733	0020_000.bin	258981	Data/Map202.rxdata
+ab7f2b81	8290	0020_000.bin	276714	Data/Map203.rxdata
+4ce8a20b	7395	0020_000.bin	285004	Data/Map204.rxdata
+8ad243e5	15835	0020_000.bin	292399	Data/Map205.rxdata
+6175f7f7	17677	0020_000.bin	308234	Data/Map206.rxdata
+32d3918d	8307	0020_000.bin	325911	Data/Map207.rxdata
+cf764bdd	10294	0020_000.bin	334218	Data/Map208.rxdata
+70ad391c	17156	0020_000.bin	344512	Data/Map209.rxdata
+c11c38e3	17079	0020_000.bin	361668	Data/Map210.rxdata
+9270976b	9788	0020_000.bin	378747	Data/MapInfos.rxdata
 e2215489	1350311	-	0	Data/messages.dat
 6a6671ac	383	-	0	Data/metadata.dat
 d2d4fd81	2907	-	0	Data/move2anim.dat
@@ -1590,7 +1601,7 @@ e7420b98	3893780	0019_001.bin	0	Data/novena_dibujos.dat
 24f58009	1728	-	0	Data/phone.dat
 2fa9c141	1010091	-	0	Data/PkmnAnimations.rxdata
 458d4f50	1463	-	0	Data/player_metadata.dat
-e7dd8265	636265	0019_002.bin	0	Data/PluginScripts.rxdata
+25c04fc3	648095	0020_000.bin	388535	Data/PluginScripts.rxdata
 a3fa20f4	2724	-	0	Data/regional_dexes.dat
 85a8f88f	9093	-	0	Data/ribbons.dat
 982ce170	998932	-	0	Data/Scripts.rxdata
@@ -1599,8 +1610,8 @@ a3fa20f4	2724	-	0	Data/regional_dexes.dat
 e3841b40	816376	-	0	Data/species.dat
 9478d729	38096	-	0	Data/species_metrics.dat
 980358ed	431	-	0	Data/States.rxdata
-0b0915d6	6156	0016_000.bin	804862	Data/System.rxdata
-fd23ffeb	457515	-	0	Data/Tilesets.rxdata
+369069c4	6322	0020_000.bin	1036630	Data/System.rxdata
+3a5f5938	464464	0020_000.bin	1042952	Data/Tilesets.rxdata
 6ab68b0a	3299	0016_000.bin	811018	Data/town_map.dat
 8de86a34	352509	-	0	Data/trainer_lists.dat
 20014e28	6200	-	0	Data/trainer_types.dat
@@ -2127,6 +2138,15 @@ fd8018a0	13827	0007_000.bin	1055870	Graphics/Battlebacks/v_alcantarilla_base1.pn
 9de5097a	16151	0007_000.bin	1157819	Graphics/Battlebacks/v_arcane_base0.png
 5746f03d	12686	0007_000.bin	1173970	Graphics/Battlebacks/v_arcane_base1.png
 896b7d8b	85105	0007_000.bin	1186656	Graphics/Battlebacks/v_arcane_bg.png
+4b59a22f	19565	0020_000.bin	1507416	Graphics/Battlebacks/v_azoteabases_base0.png
+71637ad6	14447	0020_000.bin	1526981	Graphics/Battlebacks/v_azoteabases_base1.png
+b30c83e1	20745	0020_000.bin	1541428	Graphics/Battlebacks/v_azoteabases_bg.png
+7f34bc67	22277	0020_000.bin	1562173	Graphics/Battlebacks/v_basesmurff_base0.png
+d02e16d0	17259	0020_000.bin	1584450	Graphics/Battlebacks/v_basesmurff_base1.png
+6e8849b3	25613	0020_000.bin	1601709	Graphics/Battlebacks/v_basesmurff_bg.png
+c68fb5ec	23028	0020_000.bin	1627322	Graphics/Battlebacks/v_basetroll_base0.png
+e498ef6f	16911	0020_000.bin	1650350	Graphics/Battlebacks/v_basetroll_base1.png
+7ce23c11	22290	0020_000.bin	1667261	Graphics/Battlebacks/v_basetroll_bg.png
 85451906	18358	0007_000.bin	1271761	Graphics/Battlebacks/v_bind_base0.png
 3ef506fd	14454	0007_000.bin	1290119	Graphics/Battlebacks/v_bind_base1.png
 99dccb84	138403	0007_000.bin	1304573	Graphics/Battlebacks/v_bind_bg.png
@@ -5659,8 +5679,13 @@ c75240f2	30123	-	0	Graphics/Characters/azul.png
 f32276f3	5898	-	0	Graphics/Characters/azulRojoCogidos.png
 e83db094	18397	-	0	Graphics/Characters/babyyoda.png
 e686cc75	3234	-	0	Graphics/Characters/balrog.png
+b5307f8e	6757	0020_000.bin	1689551	Graphics/Characters/Base_Cartel.png
 87c6b01d	1197	-	0	Graphics/Characters/base_dive.png
+8442cfd1	22569	0020_000.bin	1696308	Graphics/Characters/Base_Helicoptero.png
+9089bfc5	8098	0020_000.bin	1718877	Graphics/Characters/Base_Puerta.png
 af056260	2144	-	0	Graphics/Characters/base_surf.png
+9c79a68c	8067	0020_000.bin	1726975	Graphics/Characters/Base_Transportador.png
+7d7184ac	6672	0020_000.bin	1735042	Graphics/Characters/Base_Transportador_Off.png
 230c3769	3184	-	0	Graphics/Characters/bayaExotica.png
 6a2fd318	9508	-	0	Graphics/Characters/bermellon.png
 c4abff26	9538	-	0	Graphics/Characters/bermellon2.png
@@ -6205,6 +6230,7 @@ fb271598	166989	-	0	Graphics/Characters/HD_Cueva_Novato.png
 3980e848	167030	-	0	Graphics/Characters/HD_Dependiente_Ventormenta.png
 932f3ab1	172113	-	0	Graphics/Characters/HD_Dependiente_Wano.png
 06c555ed	11638	-	0	Graphics/Characters/HD_Diana.png
+98a6ec72	197274	0020_000.bin	1741714	Graphics/Characters/HD_Encapuchado.png
 6cd36d57	175937	-	0	Graphics/Characters/HD_Enfermera_Alabasta.png
 6f06eff7	184309	-	0	Graphics/Characters/HD_Enfermera_Madrid.png
 c38c5b60	174301	-	0	Graphics/Characters/HD_Enfermera_Peak.png
@@ -6317,7 +6343,7 @@ a8bf1354	197815	-	0	Graphics/Characters/HD_LoL_ElXokas.png
 64ad9979	199170	-	0	Graphics/Characters/HD_LoL_Nissaster.png
 a388a608	164219	-	0	Graphics/Characters/HD_LoL_Vi.png
 1f385603	206371	-	0	Graphics/Characters/HD_LoL_Zeling.png
-92c4244e	138531	-	0	Graphics/Characters/HD_Madrid_Pedro_Sanchez.png
+ca99d560	237430	0020_000.bin	1938988	Graphics/Characters/HD_Madrid_Pedro_Sanchez.png
 d3a4dfbd	146296	-	0	Graphics/Characters/HD_Madrid_Personaje_01.png
 ef5e2d8a	162228	-	0	Graphics/Characters/HD_Madrid_Personaje_02.png
 189af6b2	136186	-	0	Graphics/Characters/HD_Madrid_Personaje_03.png
@@ -6371,6 +6397,7 @@ c22504b7	148285	-	0	Graphics/Characters/HD_RealMadrid_Jude_Bellingham.png
 ac8feee9	185979	-	0	Graphics/Characters/HD_Senador_Falacio.png
 35a94865	268827	-	0	Graphics/Characters/HD_Smurff_Capitan.png
 e31e50d0	217559	-	0	Graphics/Characters/HD_Smurff_Hombre.png
+c080429f	373104	0020_000.bin	2176418	Graphics/Characters/HD_Smurff_Jefe.png
 cd2d7537	216846	-	0	Graphics/Characters/HD_Smurff_Mujer.png
 70bd63f5	214002	-	0	Graphics/Characters/HD_Smurff_Verde.png
 94d8a834	342622	-	0	Graphics/Characters/HD_SombreroPaja_Brook.png
@@ -6386,6 +6413,7 @@ bd5b32cf	188069	-	0	Graphics/Characters/HD_Tragaperras.png
 8ded92d9	297160	-	0	Graphics/Characters/HD_Troll_Capitan.png
 024aff4c	318548	-	0	Graphics/Characters/HD_Troll_Disfraz.png
 3c691989	213002	-	0	Graphics/Characters/HD_Troll_Hombre.png
+b9450b48	296015	0020_000.bin	2549522	Graphics/Characters/HD_Troll_Jefe.png
 24060f03	213513	-	0	Graphics/Characters/HD_Troll_Lag.png
 3414ac27	210936	-	0	Graphics/Characters/HD_Troll_Mujer.png
 92b247e4	213943	-	0	Graphics/Characters/HD_Troll_Ragequit.png
@@ -7724,6 +7752,8 @@ f806eaf7	707	-	0	Graphics/Items/LEPPABERRY.png
 ffe72182	620	-	0	Graphics/Items/LIGHTCLAY.png
 4ae4796e	6021	-	0	Graphics/Items/LINTERNA.png
 058a6290	1148	-	0	Graphics/Items/LLAVEEXPEDICION.png
+36dd18ea	6159	0020_000.bin	2845537	Graphics/Items/LLAVESMURFF.png
+1e81b899	6166	0020_000.bin	2851696	Graphics/Items/LLAVETROLL.png
 7cc38c05	3374	0019_002.bin	986140	Graphics/Items/LOADEDDICE.png
 e65b9c77	1403	-	0	Graphics/Items/LONELYMINT.png
 23704130	3736	-	0	Graphics/Items/LOPUNNITE.png
@@ -8337,6 +8367,8 @@ daa9ff5e	7829	-	0	Graphics/Pictures/Fosiles/fosil_cristal.png
 c622daba	1360	-	0	Graphics/Pictures/hallfamebars.png
 8eec5d50	90	-	0	Graphics/Pictures/hallfamebg.png
 bd3ed61a	5232	-	0	Graphics/Pictures/hatchbg.png
+11ca19e9	5988	0020_000.bin	2857862	Graphics/Pictures/Helicoptero_sombra.png
+51ff92aa	9925	0020_000.bin	2863850	Graphics/Pictures/Helicoptero_vuela.png
 33949d68	735	-	0	Graphics/Pictures/helpadventurebg.png
 fbb440f8	549	-	0	Graphics/Pictures/hiddenMovebg.png
 f04eb8a3	389	-	0	Graphics/Pictures/hiddenMoveStrobes.png
@@ -8839,6 +8871,7 @@ a2a550a6	212106	-	0	Graphics/Pictures/VS/retrato_SANJI.png
 1fc15f14	396787	-	0	Graphics/Pictures/VS/retrato_SMOKER.png
 0c9743be	690405	-	0	Graphics/Pictures/VS/retrato_SMURFF_CAPITAN.png
 387954e5	452592	-	0	Graphics/Pictures/VS/retrato_SMURFF_HOMBRE.png
+b4bcb5b7	715676	0020_000.bin	2873775	Graphics/Pictures/VS/retrato_SMURFF_JEFE.png
 d050d7bb	475257	-	0	Graphics/Pictures/VS/retrato_SMURFF_MUJER.png
 060fe330	441544	-	0	Graphics/Pictures/VS/retrato_SMURFF_VERDE.png
 0ab6a985	282031	-	0	Graphics/Pictures/VS/retrato_STING.png
@@ -8847,6 +8880,7 @@ d050d7bb	475257	-	0	Graphics/Pictures/VS/retrato_SMURFF_MUJER.png
 ad2f6bc8	521753	-	0	Graphics/Pictures/VS/retrato_TROLL_CAMPERA.png
 8dbc6347	573717	-	0	Graphics/Pictures/VS/retrato_TROLL_CAPITAN.png
 9218a803	458725	-	0	Graphics/Pictures/VS/retrato_TROLL_HOMBRE.png
+000f535d	687092	0020_001.bin	0	Graphics/Pictures/VS/retrato_TROLL_JEFE.png
 eda39192	470870	-	0	Graphics/Pictures/VS/retrato_TROLL_LAG.png
 53560347	495058	-	0	Graphics/Pictures/VS/retrato_TROLL_MUJER.png
 d7b417f6	471708	-	0	Graphics/Pictures/VS/retrato_TROLL_RAGEQUIT.png
@@ -15864,6 +15898,7 @@ c83ace1b	19145	-	0	Graphics/Tilesets/Viciaos_Alcantarilla.png
 cb402ef8	163409	-	0	Graphics/Tilesets/Viciaos_Arc_Int.png
 ee1542cb	183277	-	0	Graphics/Tilesets/Viciaos_ArcRutas.png
 b2605e84	103906	-	0	Graphics/Tilesets/Viciaos_Azotea.png
+02c3524b	61039	0020_001.bin	687092	Graphics/Tilesets/Viciaos_Bases.png
 dc14b91d	168276	-	0	Graphics/Tilesets/Viciaos_Bind.png
 45951d23	90143	-	0	Graphics/Tilesets/Viciaos_Bind_Int.png
 01d97394	135896	-	0	Graphics/Tilesets/Viciaos_BosqueReal.png
@@ -15901,7 +15936,7 @@ d8257abe	127548	-	0	Graphics/Tilesets/Viciaos_Valle.png
 17bcb652	277076	-	0	Graphics/Tilesets/Viciaos_Ventormenta.png
 50a457e8	219240	-	0	Graphics/Tilesets/Viciaos_Ventormenta_Int.png
 557f7072	77702	-	0	Graphics/Tilesets/Viciaos_Vic_Int.png
-5da76a68	198714	-	0	Graphics/Tilesets/Viciaos_Victoria.png
+7fb9e570	211139	0020_001.bin	748131	Graphics/Tilesets/Viciaos_Victoria.png
 494eda79	232445	-	0	Graphics/Tilesets/Viciaos_Wano.png
 8969e9fa	220074	-	0	Graphics/Tilesets/Viciaos_WaterSeven.png
 766144ae	246238	-	0	Graphics/Tilesets/Viciaos_Zaun.png
@@ -16128,6 +16163,7 @@ a717995f	42460	-	0	Graphics/Trainers/HD_SANJI.png
 197d9fd7	74646	-	0	Graphics/Trainers/HD_SMOKER.png
 25f21275	109135	-	0	Graphics/Trainers/HD_SMURFF_CAPITAN.png
 ed6a774d	79424	-	0	Graphics/Trainers/HD_SMURFF_HOMBRE.png
+875536ae	119241	0020_001.bin	959270	Graphics/Trainers/HD_SMURFF_JEFE.png
 d5112f16	77714	-	0	Graphics/Trainers/HD_SMURFF_MUJER.png
 6f297996	77512	-	0	Graphics/Trainers/HD_SMURFF_VERDE.png
 5a13dd9f	71742	-	0	Graphics/Trainers/HD_SOVA.png
@@ -16142,6 +16178,7 @@ f6758a43	37216	-	0	Graphics/Trainers/HD_TOUKA.png
 e80df5f6	79495	-	0	Graphics/Trainers/HD_TROLL_CAMPERA.png
 57c06f33	98787	-	0	Graphics/Trainers/HD_TROLL_CAPITAN.png
 257996d7	78342	-	0	Graphics/Trainers/HD_TROLL_HOMBRE.png
+6b2c17cf	113046	0020_001.bin	1078511	Graphics/Trainers/HD_TROLL_JEFE.png
 ded1a313	78481	-	0	Graphics/Trainers/HD_TROLL_LAG.png
 4efd2467	77089	-	0	Graphics/Trainers/HD_TROLL_MUJER.png
 55737df6	78759	-	0	Graphics/Trainers/HD_TROLL_RAGEQUIT.png
