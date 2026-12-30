@@ -1461,7 +1461,7 @@ d2d4fd81	2907	-	0	Data/move2anim.dat
 24f58009	1728	-	0	Data/phone.dat
 2fa9c141	1010091	-	0	Data/PkmnAnimations.rxdata
 458d4f50	1463	-	0	Data/player_metadata.dat
-623051ce	588394	0017_000.bin	0	Data/PluginScripts.rxdata
+9db35e06	598390	0018_000.bin	0	Data/PluginScripts.rxdata
 a3fa20f4	2724	-	0	Data/regional_dexes.dat
 85a8f88f	9093	-	0	Data/ribbons.dat
 982ce170	998932	-	0	Data/Scripts.rxdata
@@ -8229,6 +8229,8 @@ bd15c40f	16792	-	0	Graphics/Pictures/Linterna/linterna_nada.png
 a15ee9b9	48174	-	0	Graphics/Pictures/Llamas/resplandor.png
 949cdd32	1698	-	0	Graphics/Pictures/loadbg.png
 9bfbb53f	3270	-	0	Graphics/Pictures/loadPanels.png
+d68800d3	6069	0018_000.bin	598390	Graphics/Pictures/LoL/bola_azul.png
+fa274569	6070	0018_000.bin	604459	Graphics/Pictures/LoL/bola_rojo.png
 d5129f4d	27123	-	0	Graphics/Pictures/LoL/cara_01.png
 535d6368	24097	-	0	Graphics/Pictures/LoL/cara_02.png
 939b9a0d	24516	-	0	Graphics/Pictures/LoL/cara_03.png
@@ -8248,8 +8250,11 @@ f37d3cb2	28781	-	0	Graphics/Pictures/LoL/cara_NISSASTER.png
 8def9cbb	25715	-	0	Graphics/Pictures/LoL/cara_ZELING.png
 97a13775	73896	-	0	Graphics/Pictures/LoL/derrota.png
 514d4dfd	6191	-	0	Graphics/Pictures/LoL/flecha.png
+c0767ac8	6449	0018_000.bin	610529	Graphics/Pictures/LoL/golpe.png
 4f8e720a	104370	-	0	Graphics/Pictures/LoL/minimapa.png
 1f5b0d5d	208702	-	0	Graphics/Pictures/LoL/picks.png
+a7c2f16e	10158	0018_000.bin	616978	Graphics/Pictures/LoL/subdito_azul.png
+d7eb5a8d	10163	0018_000.bin	627136	Graphics/Pictures/LoL/subdito_rojo.png
 97705e31	83297	-	0	Graphics/Pictures/LoL/victoria.png
 b66019c1	1046	-	0	Graphics/Pictures/Mail/mail_AIRMAIL.png
 2e128652	3511	-	0	Graphics/Pictures/Mail/mail_BLOOMMAIL.png
