@@ -1253,7 +1253,7 @@ ec6744dc	541	-	0	Data/Enemies.rxdata
 deab83b6	151539	-	0	Data/items.dat
 0f79135f	428	-	0	Data/Items.rxdata
 f97a9d6c	4	-	0	Data/map_connections.dat
-d2eaf320	21159	-	0	Data/map_metadata.dat
+61023900	21159	0016_000.bin	0	Data/map_metadata.dat
 b06f08f4	46114	-	0	Data/Map001.rxdata
 30f3be96	4667	-	0	Data/Map002.rxdata
 e5b56035	4702	-	0	Data/Map003.rxdata
@@ -1404,8 +1404,8 @@ b73a6c10	30058	-	0	Data/Map145.rxdata
 d407715e	43015	-	0	Data/Map148.rxdata
 2ee6a85c	58613	-	0	Data/Map149.rxdata
 c249fbd9	52431	-	0	Data/Map150.rxdata
-c4839714	141569	-	0	Data/Map151.rxdata
-f1d3cbee	161628	-	0	Data/Map152.rxdata
+7ef00d9e	66152	0016_000.bin	21159	Data/Map151.rxdata
+312f20ce	71116	0016_000.bin	87311	Data/Map152.rxdata
 93b9c9d2	5187	0009_000.bin	49499	Data/Map153.rxdata
 25cc5560	4800	-	0	Data/Map154.rxdata
 4cccdd22	4152	-	0	Data/Map155.rxdata
@@ -1423,7 +1423,7 @@ de53f780	5737	-	0	Data/Map160.rxdata
 99fa72f6	5181	-	0	Data/Map167.rxdata
 364385cd	4084	-	0	Data/Map168.rxdata
 648d2265	141968	-	0	Data/Map169.rxdata
-de5543ca	58130	-	0	Data/Map170.rxdata
+35148efc	58130	0016_000.bin	158427	Data/Map170.rxdata
 cc179710	64301	-	0	Data/Map171.rxdata
 d7958964	73906	-	0	Data/Map172.rxdata
 176b6e27	71703	-	0	Data/Map173.rxdata
@@ -1461,7 +1461,7 @@ d2d4fd81	2907	-	0	Data/move2anim.dat
 24f58009	1728	-	0	Data/phone.dat
 2fa9c141	1010091	-	0	Data/PkmnAnimations.rxdata
 458d4f50	1463	-	0	Data/player_metadata.dat
-6c0fac1c	587483	0015_000.bin	0	Data/PluginScripts.rxdata
+fb5dfa06	588305	0016_000.bin	216557	Data/PluginScripts.rxdata
 a3fa20f4	2724	-	0	Data/regional_dexes.dat
 85a8f88f	9093	-	0	Data/ribbons.dat
 982ce170	998932	-	0	Data/Scripts.rxdata
@@ -1470,9 +1470,9 @@ a3fa20f4	2724	-	0	Data/regional_dexes.dat
 e3841b40	816376	-	0	Data/species.dat
 9478d729	38096	-	0	Data/species_metrics.dat
 980358ed	431	-	0	Data/States.rxdata
-b4c32fa4	6156	0009_000.bin	661139	Data/System.rxdata
+0b0915d6	6156	0016_000.bin	804862	Data/System.rxdata
 fd23ffeb	457515	-	0	Data/Tilesets.rxdata
-569aaf96	3299	-	0	Data/town_map.dat
+6ab68b0a	3299	0016_000.bin	811018	Data/town_map.dat
 8de86a34	352509	-	0	Data/trainer_lists.dat
 20014e28	6200	-	0	Data/trainer_types.dat
 d5018fbf	2657	-	0	Data/trainers.dat
