@@ -34,6 +34,10 @@ d065fa3e	11583	-	0	Audio/BGM/Islands.mid
 22cfb837	12556	-	0	Audio/BGM/Lab.mid
 b19a9dae	10808	-	0	Audio/BGM/Lappet Town.mid
 b1093f8c	8098	-	0	Audio/BGM/Lerucean Town.mid
+d9b41242	2440876	0021_000.bin	0	Audio/BGM/Liga Casta.ogg
+fab33c34	4291750	0021_001.bin	0	Audio/BGM/Liga Joselillo.ogg
+cd4771c0	3098435	0021_002.bin	0	Audio/BGM/Liga Kike.ogg
+164ceb4b	2156414	0021_003.bin	0	Audio/BGM/Liga Perez.ogg
 448b8a1b	3609148	-	0	Audio/BGM/LoL Combate.ogg
 71e513c8	1000577	-	0	Audio/BGM/LoL Grieta.ogg
 a8c24346	2523480	-	0	Audio/BGM/LoL Mayo.ogg
@@ -246,6 +250,8 @@ c19c51e3	13831	-	0	Audio/SE/Battle damage normal.ogg
 02617c2e	17622	-	0	Audio/SE/Battle jump to ball.ogg
 bc2521a7	10535	-	0	Audio/SE/Battle recall.ogg
 6cff2540	13171	-	0	Audio/SE/Battle throw.ogg
+cf7d7ee3	30350	0021_003.bin	2156414	Audio/SE/Casino bola.ogg
+972629d2	5315	0021_003.bin	2186764	Audio/SE/Casino ficha.ogg
 338ffbe2	9511	-	0	Audio/SE/Cries/ABOMASNOW.ogg
 7ec1ca14	7180	-	0	Audio/SE/Cries/ABRA.ogg
 85c5dbc3	4742	-	0	Audio/SE/Cries/ABSOL.ogg
@@ -1369,18 +1375,18 @@ f95a62c4	12899	-	0	Audio/SE/Voltorb Flip level up.ogg
 136f7fdc	1477	0003_000.bin	0	Como_combatir_online.txt
 002e2e08	1237	-	0	Como_publicar.txt
 d0ad236b	24400	-	0	Data/abilities.dat
-2dae7a7e	1574	-	0	Data/Actors.rxdata
-0956a2f7	24792	-	0	Data/Animations.rxdata
-f0960b0c	222	-	0	Data/Armors.rxdata
+fedf7a4c	1574	0021_003.bin	2192079	Data/Actors.rxdata
+085ac17f	24792	0021_003.bin	2193653	Data/Animations.rxdata
+08f9e5d7	222	0021_003.bin	2218445	Data/Armors.rxdata
 c1c0e6cb	2498	-	0	Data/berry_plants.dat
 9bd8241d	182	-	0	Data/Classes.rxdata
-99ab02d1	2547	-	0	Data/CommonEvents.rxdata
+9970b0e6	2547	0021_003.bin	2218667	Data/CommonEvents.rxdata
 f0ef7e24	15220	-	0	Data/encounters.dat
-ec6744dc	541	-	0	Data/Enemies.rxdata
+6d73c6cf	541	0021_003.bin	2221214	Data/Enemies.rxdata
 abc9e594	151939	0020_000.bin	0	Data/items.dat
-0f79135f	428	-	0	Data/Items.rxdata
+ff81b687	428	0021_003.bin	2221755	Data/Items.rxdata
 f97a9d6c	4	-	0	Data/map_connections.dat
-7c6cea07	22298	0020_000.bin	151939	Data/map_metadata.dat
+76d456e4	22401	0021_003.bin	2222183	Data/map_metadata.dat
 b06f08f4	46114	-	0	Data/Map001.rxdata
 30f3be96	4667	-	0	Data/Map002.rxdata
 e5b56035	4702	-	0	Data/Map003.rxdata
@@ -1550,20 +1556,20 @@ de53f780	5737	-	0	Data/Map160.rxdata
 99fa72f6	5181	-	0	Data/Map167.rxdata
 364385cd	4084	-	0	Data/Map168.rxdata
 648d2265	141968	-	0	Data/Map169.rxdata
-d51486c9	61779	0020_000.bin	174237	Data/Map170.rxdata
-cc179710	64301	-	0	Data/Map171.rxdata
+54c1efce	64512	0021_003.bin	2244584	Data/Map170.rxdata
+ed3949e7	68396	0021_003.bin	2309096	Data/Map171.rxdata
 d7958964	73906	-	0	Data/Map172.rxdata
 176b6e27	71703	-	0	Data/Map173.rxdata
-39e61a0f	92268	-	0	Data/Map174.rxdata
+07c5f1db	97187	0021_003.bin	2377492	Data/Map174.rxdata
 863122d6	5187	0009_000.bin	59866	Data/Map175.rxdata
 45f9db3e	4800	-	0	Data/Map176.rxdata
 37e69168	4150	-	0	Data/Map177.rxdata
 94308330	4130	-	0	Data/Map178.rxdata
-14fdbe7d	4784	-	0	Data/Map179.rxdata
-13a2c563	8701	-	0	Data/Map180.rxdata
-a00a340d	9773	-	0	Data/Map181.rxdata
-6d8740be	9413	-	0	Data/Map182.rxdata
-ecab8536	8229	-	0	Data/Map183.rxdata
+7d4db325	4787	0021_003.bin	2474679	Data/Map179.rxdata
+0f11d0a0	10192	0021_003.bin	2479466	Data/Map180.rxdata
+f50ca53f	10450	0021_003.bin	2489658	Data/Map181.rxdata
+cffebe3d	10086	0021_003.bin	2500108	Data/Map182.rxdata
+33b039ca	8996	0021_003.bin	2510194	Data/Map183.rxdata
 6767babf	41470	-	0	Data/Map184.rxdata
 41990ef8	63658	-	0	Data/Map185.rxdata
 e5e5dbc6	69157	-	0	Data/Map186.rxdata
@@ -1591,7 +1597,8 @@ ab7f2b81	8290	0020_000.bin	276714	Data/Map203.rxdata
 cf764bdd	10294	0020_000.bin	334218	Data/Map208.rxdata
 70ad391c	17156	0020_000.bin	344512	Data/Map209.rxdata
 c11c38e3	17079	0020_000.bin	361668	Data/Map210.rxdata
-9270976b	9788	0020_000.bin	378747	Data/MapInfos.rxdata
+0590c8d5	31412	0021_003.bin	2519190	Data/Map211.rxdata
+45b3e40b	9835	0021_003.bin	2550602	Data/MapInfos.rxdata
 e2215489	1350311	-	0	Data/messages.dat
 6a6671ac	383	-	0	Data/metadata.dat
 d2d4fd81	2907	-	0	Data/move2anim.dat
@@ -1601,24 +1608,24 @@ e7420b98	3893780	0019_001.bin	0	Data/novena_dibujos.dat
 24f58009	1728	-	0	Data/phone.dat
 2fa9c141	1010091	-	0	Data/PkmnAnimations.rxdata
 458d4f50	1463	-	0	Data/player_metadata.dat
-25c04fc3	648095	0020_000.bin	388535	Data/PluginScripts.rxdata
+6d94952b	695115	0021_003.bin	2560437	Data/PluginScripts.rxdata
 a3fa20f4	2724	-	0	Data/regional_dexes.dat
 85a8f88f	9093	-	0	Data/ribbons.dat
 982ce170	998932	-	0	Data/Scripts.rxdata
 9b546745	8400	-	0	Data/shadow_pokemon.dat
-6d0ea26d	377	-	0	Data/Skills.rxdata
+4d33fc53	377	0021_003.bin	3255552	Data/Skills.rxdata
 e3841b40	816376	-	0	Data/species.dat
 9478d729	38096	-	0	Data/species_metrics.dat
-980358ed	431	-	0	Data/States.rxdata
-369069c4	6322	0020_000.bin	1036630	Data/System.rxdata
-3a5f5938	464464	0020_000.bin	1042952	Data/Tilesets.rxdata
-6ab68b0a	3299	0016_000.bin	811018	Data/town_map.dat
+fcc8aa66	431	0021_003.bin	3255929	Data/States.rxdata
+17196eb2	6575	0021_003.bin	3256360	Data/System.rxdata
+dde90d40	471724	0021_003.bin	3262935	Data/Tilesets.rxdata
+ba7504c1	3299	0021_003.bin	3734659	Data/town_map.dat
 8de86a34	352509	-	0	Data/trainer_lists.dat
 20014e28	6200	-	0	Data/trainer_types.dat
 d5018fbf	2657	-	0	Data/trainers.dat
 0dd96361	345	-	0	Data/Troops.rxdata
 62730bb6	1422	-	0	Data/types.dat
-609c9f5e	245	-	0	Data/Weapons.rxdata
+fedaac79	245	0021_003.bin	3737958	Data/Weapons.rxdata
 83ff7b90	44512	-	0	Fonts/power clear bold.ttf
 cbc7ebec	50296	-	0	Fonts/power clear.ttf
 51bd4505	24704	-	0	Fonts/power green narrow.ttf
@@ -5895,6 +5902,11 @@ f037cf2f	9315	-	0	Graphics/Characters/campista.png
 b3229367	10950	-	0	Graphics/Characters/carabina.png
 5a185e53	11187	-	0	Graphics/Characters/carabina2.png
 cb34d3be	17934	-	0	Graphics/Characters/carroCamreupt.png
+f336947c	7980	0021_003.bin	3738203	Graphics/Characters/Casino_Cartel_Caja.png
+1014f0cc	8192	0021_003.bin	3746183	Graphics/Characters/Casino_Cartel_Combate.png
+3029eb80	8589	0021_003.bin	3754375	Graphics/Characters/Casino_Cartel_Evolucion.png
+74744394	7472	0021_003.bin	3762964	Graphics/Characters/Casino_Cartel_MT.png
+28121b1b	164831	0021_003.bin	3770436	Graphics/Characters/Casino_Rotulo.png
 685195cb	5282	-	0	Graphics/Characters/casta.png
 7715a5a5	2624	-	0	Graphics/Characters/cayena.png
 df7dff06	2691	-	0	Graphics/Characters/cayena2.png
@@ -6223,6 +6235,10 @@ b33e43b5	189300	-	0	Graphics/Characters/HD_Bind_Vecino_2.png
 9af23430	11887	-	0	Graphics/Characters/HD_Bomba_Pintura.png
 bf5e824c	32788	-	0	Graphics/Characters/HD_Carta_Pokemon.png
 9f06b730	16866	-	0	Graphics/Characters/HD_Cartel_Fosiles.png
+75d97e6c	146470	0021_003.bin	3935267	Graphics/Characters/HD_Casino_Azafata_1.png
+d4ecc772	139193	0021_004.bin	0	Graphics/Characters/HD_Casino_Azafata_2.png
+05ed5e97	133778	0021_004.bin	139193	Graphics/Characters/HD_Casino_Azafata_3.png
+bd247849	135368	0021_004.bin	272971	Graphics/Characters/HD_Casino_Crupier.png
 fb271598	166989	-	0	Graphics/Characters/HD_Cueva_Novato.png
 773b9253	178434	-	0	Graphics/Characters/HD_Dependiente_Alabasta.png
 12f04e23	152936	-	0	Graphics/Characters/HD_Dependiente_Madrid.png
@@ -8189,6 +8205,13 @@ a808afef	429476	-	0	Graphics/Pictures/Cartas/carta_MEW_V.png
 d3c4dfce	394644	-	0	Graphics/Pictures/Cartas/carta_MEWTWO.png
 a0c9a4c1	424704	-	0	Graphics/Pictures/Cartas/carta_MEWTWO_V.png
 afe223a3	391271	-	0	Graphics/Pictures/Cartas/carta_PIKACHU.png
+821e29e2	6727	0021_004.bin	408339	Graphics/Pictures/Casino/bola.png
+af5103a1	31878	0021_004.bin	415066	Graphics/Pictures/Casino/brillo.png
+30459cd8	76064	0021_004.bin	446944	Graphics/Pictures/Casino/cuenco.png
+4c3254b3	53025	0021_004.bin	523008	Graphics/Pictures/Casino/fichas.png
+6bcdbc02	126851	0021_004.bin	576033	Graphics/Pictures/Casino/maquina.png
+05a5cd84	127856	0021_004.bin	702884	Graphics/Pictures/Casino/rueda.png
+d3c45c79	649512	0021_004.bin	830740	Graphics/Pictures/Casino/tapete.png
 ec3b8fc3	1058	-	0	Graphics/Pictures/category.png
 ae9c061a	469203	-	0	Graphics/Pictures/CharacterSelect/fondo.png
 acde2c85	273953	-	0	Graphics/Pictures/CharacterSelect/HD/personaje01.png
@@ -8353,7 +8376,7 @@ a51b2800	16360	-	0	Graphics/Pictures/FF7/Storage/overlay_marking.png
 5dcfb72d	36362	-	0	Graphics/Pictures/FF7/Summary/bg_2.png
 fa2df3b0	37209	-	0	Graphics/Pictures/FF7/Summary/bg_3.png
 a735a0fc	34689	-	0	Graphics/Pictures/FF7/Summary/bg_4.png
-70c68a06	35596	-	0	Graphics/Pictures/FF7/Summary/bg_5.png
+b88c19a3	36220	0021_004.bin	1480252	Graphics/Pictures/FF7/Summary/bg_5.png
 cacdbf73	34966	-	0	Graphics/Pictures/FF7/Summary/bg_egg.png
 e2f67ec6	29660	-	0	Graphics/Pictures/FF7/Summary/bg_learnmove.png
 4214d68e	30787	-	0	Graphics/Pictures/FF7/Summary/bg_movedetail.png
@@ -13463,6 +13486,7 @@ e84cabdf	1838	-	0	Graphics/Pokemon/Front/BELLOSSOM.png
 68de25e3	1725	-	0	Graphics/Pokemon/Front/BELLSPROUT.png
 9e4e11d9	809	-	0	Graphics/Pokemon/Front/BERGMITE.png
 b55436ac	998	-	0	Graphics/Pokemon/Front/BEWEAR.png
+5f8a1fd6	45248	0021_004.bin	1516472	Graphics/Pokemon/Front/BEWEAR_1.png
 14ca8ab7	2363	-	0	Graphics/Pokemon/Front/BIBAREL.png
 adbdb39c	2356	-	0	Graphics/Pokemon/Front/BIBAREL_female.png
 b6c54155	1768	-	0	Graphics/Pokemon/Front/BIDOOF.png
@@ -13528,6 +13552,7 @@ d0b60676	2027	-	0	Graphics/Pokemon/Front/CASTFORM_3.png
 8fe848d2	1898	-	0	Graphics/Pokemon/Front/CATERPIE.png
 450e51d1	1861	-	0	Graphics/Pokemon/Front/CELEBI.png
 3e3d0e6d	2918	-	0	Graphics/Pokemon/Front/CELESTEELA.png
+d22aca43	44950	0021_004.bin	1561720	Graphics/Pokemon/Front/CELESTEELA_1.png
 32b0fb55	13611	-	0	Graphics/Pokemon/Front/CENTISKORCH.png
 c8a6fb38	3356	0019_002.bin	1875663	Graphics/Pokemon/Front/CERULEDGE.png
 8813fcc8	2872	0019_002.bin	1879019	Graphics/Pokemon/Front/CETITAN.png
@@ -13547,6 +13572,7 @@ dc7c8c93	2378	-	0	Graphics/Pokemon/Front/CHARMELEON.png
 0fa345d7	845	-	0	Graphics/Pokemon/Front/CHESPIN.png
 4a930139	7021	-	0	Graphics/Pokemon/Front/CHEWTLE.png
 7f271ed7	3183	0019_002.bin	1885107	Graphics/Pokemon/Front/CHIENPAO.png
+44d0d5d7	62854	0021_004.bin	1606670	Graphics/Pokemon/Front/CHIENPAO_1.png
 2d7f5145	1850	-	0	Graphics/Pokemon/Front/CHIKORITA.png
 e94b94f6	2230	-	0	Graphics/Pokemon/Front/CHIMCHAR.png
 b85265c6	1777	-	0	Graphics/Pokemon/Front/CHIMECHO.png
@@ -13609,6 +13635,7 @@ df6190d6	1908	-	0	Graphics/Pokemon/Front/CUBONE.png
 e948b359	1850	-	0	Graphics/Pokemon/Front/CYNDAQUIL.png
 1fe2bb28	2738	0019_002.bin	1896461	Graphics/Pokemon/Front/DACHSBUN.png
 9cc0357a	2600	-	0	Graphics/Pokemon/Front/DARKRAI.png
+a9098eaf	43235	0021_004.bin	1669524	Graphics/Pokemon/Front/DARKRAI_1.png
 f536f03a	3143	-	0	Graphics/Pokemon/Front/DARMANITAN.png
 df452e4d	1973	-	0	Graphics/Pokemon/Front/DARMANITAN_1.png
 e0c6199d	941	-	0	Graphics/Pokemon/Front/DARTRIX.png
@@ -13627,6 +13654,7 @@ c1fbff60	2128	-	0	Graphics/Pokemon/Front/DEINO.png
 751132cb	3321	-	0	Graphics/Pokemon/Front/DEOXYS_1.png
 f21896f0	3058	-	0	Graphics/Pokemon/Front/DEOXYS_2.png
 346c35c8	3104	-	0	Graphics/Pokemon/Front/DEOXYS_3.png
+a05dc1f6	42591	0021_004.bin	1712759	Graphics/Pokemon/Front/DEOXYS_4.png
 20bfe122	2108	-	0	Graphics/Pokemon/Front/DEWGONG.png
 22125d3d	2333	-	0	Graphics/Pokemon/Front/DEWOTT.png
 59cf782f	797	-	0	Graphics/Pokemon/Front/DEWPIDER.png
@@ -13693,6 +13721,7 @@ ddf13cea	30965	-	0	Graphics/Pokemon/Front/ELECTABUZZ_1.png
 91fa49bb	3621	-	0	Graphics/Pokemon/Front/ELECTIVIRE.png
 c59554d3	2011	-	0	Graphics/Pokemon/Front/ELECTRIKE.png
 e9231b30	1743	-	0	Graphics/Pokemon/Front/ELECTRODE.png
+c643c66b	44864	0021_004.bin	1755350	Graphics/Pokemon/Front/ELECTRODE_1.png
 a238b8e8	2223	-	0	Graphics/Pokemon/Front/ELEKID.png
 ab740a0c	2184	-	0	Graphics/Pokemon/Front/ELGYEM.png
 bcd9565e	4632	-	0	Graphics/Pokemon/Front/EMBOAR.png
@@ -13732,6 +13761,7 @@ dabbd334	935	-	0	Graphics/Pokemon/Front/FLABÉBÉ_4.png
 38b46e9a	1484	0019_002.bin	1923963	Graphics/Pokemon/Front/FLAMIGO.png
 dc88074e	11170	-	0	Graphics/Pokemon/Front/FLAPPLE.png
 da767da2	2312	-	0	Graphics/Pokemon/Front/FLAREON.png
+749b0dc0	46915	0021_004.bin	1800214	Graphics/Pokemon/Front/FLAREON_1.png
 7fdcdbbf	908	-	0	Graphics/Pokemon/Front/FLETCHINDER.png
 89241b51	707	-	0	Graphics/Pokemon/Front/FLETCHLING.png
 b57daaa6	1513	0019_002.bin	1925447	Graphics/Pokemon/Front/FLITTLE.png
@@ -13785,8 +13815,10 @@ c784a79a	2109	-	0	Graphics/Pokemon/Front/GASTRODON_1.png
 457013fd	3036	-	0	Graphics/Pokemon/Front/GENESECT_3.png
 de064faa	3012	-	0	Graphics/Pokemon/Front/GENESECT_4.png
 ec9d0750	2223	-	0	Graphics/Pokemon/Front/GENGAR.png
+3fbcdfda	39305	0021_004.bin	1847129	Graphics/Pokemon/Front/GENGAR_2.png
 38687811	1896	-	0	Graphics/Pokemon/Front/GEODUDE.png
 6d9a4a7c	3071	0019_002.bin	1938040	Graphics/Pokemon/Front/GHOLDENGO.png
+e81a547d	72184	0021_004.bin	1886434	Graphics/Pokemon/Front/GHOLDENGO_1.png
 dbbec3cd	2180	-	0	Graphics/Pokemon/Front/GIBLE.png
 31a2d312	2173	-	0	Graphics/Pokemon/Front/GIBLE_female.png
 4157754d	3695	-	0	Graphics/Pokemon/Front/GIGALITH.png
@@ -13886,6 +13918,7 @@ ed276b2a	1996	-	0	Graphics/Pokemon/Front/HOOTHOOT.png
 08d570ff	1858	-	0	Graphics/Pokemon/Front/HOPPIP.png
 84d1788a	1658	-	0	Graphics/Pokemon/Front/HORSEA.png
 431ebc27	2795	-	0	Graphics/Pokemon/Front/HOUNDOOM.png
+3f8b6bcc	57007	0021_004.bin	1958618	Graphics/Pokemon/Front/HOUNDOOM_2.png
 e8477432	2784	-	0	Graphics/Pokemon/Front/HOUNDOOM_female.png
 b9dd2bc0	1993	-	0	Graphics/Pokemon/Front/HOUNDOUR.png
 3207334c	2506	0019_002.bin	1958858	Graphics/Pokemon/Front/HOUNDSTONE.png
@@ -13936,6 +13969,7 @@ e6819872	1019	-	0	Graphics/Pokemon/Front/KARTANA.png
 0aaf1253	2995	-	0	Graphics/Pokemon/Front/KELDEO_1.png
 a4680729	1854	0019_002.bin	1999255	Graphics/Pokemon/Front/KILOWATTREL.png
 7192c5fc	3802	0019_002.bin	2001109	Graphics/Pokemon/Front/KINGAMBIT.png
+e89c05b0	43471	0021_004.bin	2015625	Graphics/Pokemon/Front/KINGAMBIT_1.png
 df900950	2504	-	0	Graphics/Pokemon/Front/KINGDRA.png
 416ea0da	2962	-	0	Graphics/Pokemon/Front/KINGLER.png
 33d94bd8	2057	-	0	Graphics/Pokemon/Front/KIRLIA.png
@@ -13975,6 +14009,7 @@ beefdf3b	2652	-	0	Graphics/Pokemon/Front/LATIAS.png
 7f76b9c3	3160	-	0	Graphics/Pokemon/Front/LATIOS.png
 b04da81f	2688	-	0	Graphics/Pokemon/Front/LEAFEON.png
 25d4e805	2803	-	0	Graphics/Pokemon/Front/LEAVANNY.png
+87d5711d	35588	0021_004.bin	2059096	Graphics/Pokemon/Front/LEAVANNY_1.png
 cf54c5d9	1476	0019_002.bin	2015547	Graphics/Pokemon/Front/LECHONK.png
 89eac49c	2533	-	0	Graphics/Pokemon/Front/LEDIAN.png
 9b129a7a	2500	-	0	Graphics/Pokemon/Front/LEDIAN_female.png
@@ -13996,6 +14031,7 @@ c6a2f720	2583	-	0	Graphics/Pokemon/Front/LOPUNNY.png
 c19d692b	1727	-	0	Graphics/Pokemon/Front/LOTAD.png
 838def26	3194	-	0	Graphics/Pokemon/Front/LOUDRED.png
 e4341325	2620	-	0	Graphics/Pokemon/Front/LUCARIO.png
+a8551acd	33232	0021_004.bin	2094684	Graphics/Pokemon/Front/LUCARIO_2.png
 ee3014f9	3296	-	0	Graphics/Pokemon/Front/LUDICOLO.png
 a322961c	3286	-	0	Graphics/Pokemon/Front/LUDICOLO_female.png
 3cc08429	2839	-	0	Graphics/Pokemon/Front/LUGIA.png
@@ -14058,6 +14094,7 @@ b3d02769	1941	-	0	Graphics/Pokemon/Front/MELMETAL.png
 dfa8b0f5	2637	-	0	Graphics/Pokemon/Front/MELOETTA_1.png
 73d14c2c	941	-	0	Graphics/Pokemon/Front/MELTAN.png
 030e0241	3024	0019_002.bin	2026412	Graphics/Pokemon/Front/MEOWSCARADA.png
+c72261d9	56711	0021_004.bin	2127916	Graphics/Pokemon/Front/MEOWSCARADA_1.png
 f2df1958	999	-	0	Graphics/Pokemon/Front/MEOWSTIC.png
 0b2bd818	992	-	0	Graphics/Pokemon/Front/MEOWSTIC_female.png
 8c1eecbf	2244	-	0	Graphics/Pokemon/Front/MEOWTH.png
@@ -14067,6 +14104,7 @@ c29cc5bb	29785	-	0	Graphics/Pokemon/Front/METAGROSS_2.png
 7ea7c393	3024	-	0	Graphics/Pokemon/Front/METANG.png
 20b9e657	1660	-	0	Graphics/Pokemon/Front/METAPOD.png
 e084d3f2	1873	-	0	Graphics/Pokemon/Front/MEW.png
+e440e374	55025	0021_004.bin	2184627	Graphics/Pokemon/Front/MEW_1.png
 6f9e267f	2730	-	0	Graphics/Pokemon/Front/MEWTWO.png
 f69a4600	2465	-	0	Graphics/Pokemon/Front/MIENFOO.png
 a0041d39	3174	-	0	Graphics/Pokemon/Front/MIENSHAO.png
@@ -14082,6 +14120,8 @@ ba1deaf9	810	-	0	Graphics/Pokemon/Front/MIMIKYU.png
 e1e71e5f	935	-	0	Graphics/Pokemon/Front/MINIOR.png
 c590af1a	846	-	0	Graphics/Pokemon/Front/MINIOR_1.png
 d56e51db	846	-	0	Graphics/Pokemon/Front/MINIOR_2.png
+836c048e	58589	0021_004.bin	2239652	Graphics/Pokemon/Front/MINIOR_20.png
+8ccfe5b1	57163	0021_004.bin	2298241	Graphics/Pokemon/Front/MINIOR_21.png
 cae4091a	846	-	0	Graphics/Pokemon/Front/MINIOR_3.png
 a4d4ed7b	846	-	0	Graphics/Pokemon/Front/MINIOR_4.png
 59be96d1	846	-	0	Graphics/Pokemon/Front/MINIOR_5.png
@@ -14100,6 +14140,7 @@ a2cb1587	6602	-	0	Graphics/Pokemon/Front/MORPEKO.png
 8c22fb0c	6369	-	0	Graphics/Pokemon/Front/MORPEKO_1.png
 8c19bea4	2467	-	0	Graphics/Pokemon/Front/MOTHIM.png
 98ca93bb	2703	-	0	Graphics/Pokemon/Front/MRMIME.png
+3628ea50	50388	0021_004.bin	2355404	Graphics/Pokemon/Front/MRMIME_2.png
 94133742	2465	-	0	Graphics/Pokemon/Front/MRRIME.png
 f28d450d	1173	-	0	Graphics/Pokemon/Front/MUDBRAY.png
 5fb687f8	1967	-	0	Graphics/Pokemon/Front/MUDKIP.png
@@ -14219,6 +14260,7 @@ b58acead	1942	-	0	Graphics/Pokemon/Front/POOCHYENA.png
 9320554f	930	-	0	Graphics/Pokemon/Front/POPPLIO.png
 9610e07e	1736	-	0	Graphics/Pokemon/Front/PORYGON.png
 3da1086b	1809	-	0	Graphics/Pokemon/Front/PORYGON2.png
+67ccfd04	46374	0021_004.bin	2405792	Graphics/Pokemon/Front/PORYGON2_1.png
 4637182f	1989	-	0	Graphics/Pokemon/Front/PORYGONZ.png
 b24fa54b	1771	-	0	Graphics/Pokemon/Front/PRIMARINA.png
 0272cddc	2876	-	0	Graphics/Pokemon/Front/PRIMEAPE.png
@@ -14268,6 +14310,7 @@ e36c01af	1901	-	0	Graphics/Pokemon/Front/REMORAID.png
 8bb3eb9d	4599	-	0	Graphics/Pokemon/Front/RESHIRAM.png
 36c4a7da	2943	-	0	Graphics/Pokemon/Front/REUNICLUS.png
 9f76f1e1	2888	0019_002.bin	2084401	Graphics/Pokemon/Front/REVAVROOM.png
+aa58c126	63419	0021_004.bin	2452166	Graphics/Pokemon/Front/REVAVROOM_1.png
 ed0a065d	3426	-	0	Graphics/Pokemon/Front/RHYDON.png
 4603061f	3363	-	0	Graphics/Pokemon/Front/RHYDON_female.png
 0d68766d	2455	-	0	Graphics/Pokemon/Front/RHYHORN.png
@@ -14276,6 +14319,7 @@ ed0a065d	3426	-	0	Graphics/Pokemon/Front/RHYDON.png
 77f1ea41	3872	-	0	Graphics/Pokemon/Front/RHYPERIOR_female.png
 4bf924bc	907	-	0	Graphics/Pokemon/Front/RIBOMBEE.png
 d5846794	16911	-	0	Graphics/Pokemon/Front/RILLABOOM.png
+e974af09	69690	0021_004.bin	2515585	Graphics/Pokemon/Front/RILLABOOM_1.png
 99a1e35d	1855	-	0	Graphics/Pokemon/Front/RIOLU.png
 8146162c	3878	0019_002.bin	2087289	Graphics/Pokemon/Front/ROARINGMOON.png
 22579196	924	-	0	Graphics/Pokemon/Front/ROCKRUFF.png
@@ -14483,6 +14527,7 @@ b9e71e3a	1903	-	0	Graphics/Pokemon/Front/TAPUFINI.png
 a9ce39f9	1953	0019_002.bin	2124314	Graphics/Pokemon/Front/TAROUNTULA.png
 498ad5ef	1235	0019_002.bin	2126267	Graphics/Pokemon/Front/TATSUGIRI.png
 c13fd807	2791	-	0	Graphics/Pokemon/Front/TAUROS.png
+fcf0a5bf	59043	0021_004.bin	2585275	Graphics/Pokemon/Front/TAUROS_4.png
 8f633dc8	1841	-	0	Graphics/Pokemon/Front/TEDDIURSA.png
 0175ceb1	2320	-	0	Graphics/Pokemon/Front/TENTACOOL.png
 7c5458e5	3176	-	0	Graphics/Pokemon/Front/TENTACRUEL.png
@@ -14496,8 +14541,10 @@ af9282dd	3899	-	0	Graphics/Pokemon/Front/THUNDURUS_1.png
 bb199056	2366	-	0	Graphics/Pokemon/Front/THWACKEY.png
 4885dae6	2308	-	0	Graphics/Pokemon/Front/TIMBURR.png
 9c5fff96	3649	0019_002.bin	2129436	Graphics/Pokemon/Front/TINGLU.png
+f4e2a2df	47082	0021_004.bin	2644318	Graphics/Pokemon/Front/TINGLU_1.png
 c53699c2	1607	0019_002.bin	2133085	Graphics/Pokemon/Front/TINKATINK.png
 bbb097a8	3562	0019_002.bin	2134692	Graphics/Pokemon/Front/TINKATON.png
+1d6aa098	50725	0021_004.bin	2691400	Graphics/Pokemon/Front/TINKATON_1.png
 7b9429a4	2334	0019_002.bin	2138254	Graphics/Pokemon/Front/TINKATUFF.png
 93654d91	2285	-	0	Graphics/Pokemon/Front/TIRTOUGA.png
 ea9485d7	1423	0019_002.bin	2140588	Graphics/Pokemon/Front/TOEDSCOOL.png
@@ -14521,6 +14568,7 @@ e811ea8a	2695	-	0	Graphics/Pokemon/Front/TOXICROAK.png
 cdd57deb	2692	-	0	Graphics/Pokemon/Front/TOXICROAK_female.png
 7cb3ee5f	12876	-	0	Graphics/Pokemon/Front/TOXTRICITY.png
 f3e52f70	11827	-	0	Graphics/Pokemon/Front/TOXTRICITY_1.png
+ebc5d66a	47626	0021_004.bin	2742125	Graphics/Pokemon/Front/TOXTRICITY_2.png
 2a58e95a	2364	-	0	Graphics/Pokemon/Front/TRANQUILL.png
 3d1ec439	1689	-	0	Graphics/Pokemon/Front/TRAPINCH.png
 55941dd2	2125	-	0	Graphics/Pokemon/Front/TREECKO.png
@@ -14617,11 +14665,13 @@ a212d948	2562	-	0	Graphics/Pokemon/Front/WEAVILE.png
 b902797c	2154	-	0	Graphics/Pokemon/Front/WEEPINBELL.png
 4ce9cba7	2026	-	0	Graphics/Pokemon/Front/WEEPINBELL_shadow.png
 d937b2ee	3017	-	0	Graphics/Pokemon/Front/WEEZING.png
+f819df4c	81093	0021_004.bin	2789751	Graphics/Pokemon/Front/WEEZING_2.png
 897cdd0d	2651	-	0	Graphics/Pokemon/Front/WHIMSICOTT.png
 46fc3215	2885	-	0	Graphics/Pokemon/Front/WHIRLIPEDE.png
 4997ee21	2617	-	0	Graphics/Pokemon/Front/WHISCASH.png
 54660916	1952	-	0	Graphics/Pokemon/Front/WHISMUR.png
 074f778a	2309	-	0	Graphics/Pokemon/Front/WIGGLYTUFF.png
+f216d32f	71148	0021_004.bin	2870844	Graphics/Pokemon/Front/WIGGLYTUFF_1.png
 deb0db2d	949	0019_002.bin	2157105	Graphics/Pokemon/Front/WIGLETT.png
 5d3b6d28	844	-	0	Graphics/Pokemon/Front/WIMPOD.png
 7c532ca5	1727	-	0	Graphics/Pokemon/Front/WINGULL.png
@@ -14653,6 +14703,7 @@ c2171565	884	-	0	Graphics/Pokemon/Front/YUNGOOS.png
 0469ee6a	2233	-	0	Graphics/Pokemon/Front/YVELTAL.png
 736746db	15918	-	0	Graphics/Pokemon/Front/ZACIAN.png
 edcfb0af	2417	-	0	Graphics/Pokemon/Front/ZACIAN_1.png
+a76868ed	45381	0021_004.bin	2941992	Graphics/Pokemon/Front/ZACIAN_2.png
 6d8bc6ca	15878	-	0	Graphics/Pokemon/Front/ZAMAZENTA.png
 e9fd9aa9	2422	-	0	Graphics/Pokemon/Front/ZAMAZENTA_1.png
 bcbcea83	2884	-	0	Graphics/Pokemon/Front/ZANGOOSE.png
@@ -14740,6 +14791,7 @@ b9a0d181	967	-	0	Graphics/Pokemon/Icons/BELDUM.png
 dd971f34	759	-	0	Graphics/Pokemon/Icons/BELLSPROUT.png
 79560d6c	748	-	0	Graphics/Pokemon/Icons/BERGMITE.png
 b23ac5fe	848	-	0	Graphics/Pokemon/Icons/BEWEAR.png
+ddb29587	14076	0021_004.bin	2987373	Graphics/Pokemon/Icons/BEWEAR_1.png
 78d2e6cd	1173	-	0	Graphics/Pokemon/Icons/BIBAREL.png
 c6ab6f65	900	-	0	Graphics/Pokemon/Icons/BIDOOF.png
 b7714eb6	1563	-	0	Graphics/Pokemon/Icons/BINACLE.png
@@ -14795,6 +14847,7 @@ a8ed9aab	812	-	0	Graphics/Pokemon/Icons/CASTFORM.png
 16d116c9	838	-	0	Graphics/Pokemon/Icons/CATERPIE.png
 c86bed3c	972	-	0	Graphics/Pokemon/Icons/CELEBI.png
 296b0c9d	1302	-	0	Graphics/Pokemon/Icons/CELESTEELA.png
+d1c6f0e3	12608	0021_004.bin	3001449	Graphics/Pokemon/Icons/CELESTEELA_1.png
 839d465c	942	-	0	Graphics/Pokemon/Icons/CENTISKORCH.png
 9cb5ed44	5388	0019_002.bin	2230105	Graphics/Pokemon/Icons/CERULEDGE.png
 e732e472	6760	0019_002.bin	2235493	Graphics/Pokemon/Icons/CETITAN.png
@@ -14814,6 +14867,7 @@ adca44a1	1038	-	0	Graphics/Pokemon/Icons/CHERRIM_1.png
 b83774cb	949	-	0	Graphics/Pokemon/Icons/CHESPIN.png
 699d2659	1322	-	0	Graphics/Pokemon/Icons/CHEWTLE.png
 40131467	6526	0019_002.bin	2245859	Graphics/Pokemon/Icons/CHIENPAO.png
+574be131	15234	0021_004.bin	3014057	Graphics/Pokemon/Icons/CHIENPAO_1.png
 8d17897d	985	-	0	Graphics/Pokemon/Icons/CHIKORITA.png
 599dc0e8	1024	-	0	Graphics/Pokemon/Icons/CHIMCHAR.png
 5f8b9881	950	-	0	Graphics/Pokemon/Icons/CHIMECHO.png
@@ -14871,6 +14925,7 @@ b2e3eb1e	761	-	0	Graphics/Pokemon/Icons/CUTIEFLY.png
 142f3f6d	1070	-	0	Graphics/Pokemon/Icons/CYNDAQUIL.png
 bcca514f	8404	0019_002.bin	2271261	Graphics/Pokemon/Icons/DACHSBUN.png
 655adb40	1330	-	0	Graphics/Pokemon/Icons/DARKRAI.png
+65c4926a	13157	0021_004.bin	3029291	Graphics/Pokemon/Icons/DARKRAI_1.png
 ce7900a9	1203	-	0	Graphics/Pokemon/Icons/DARMANITAN.png
 6ae737cc	1069	-	0	Graphics/Pokemon/Icons/DARMANITAN_1.png
 4a9cbc0d	906	-	0	Graphics/Pokemon/Icons/DARTRIX.png
@@ -14889,6 +14944,7 @@ bd6586f6	1301	-	0	Graphics/Pokemon/Icons/DEOXYS.png
 31d92304	1394	-	0	Graphics/Pokemon/Icons/DEOXYS_1.png
 ce8e58c9	1306	-	0	Graphics/Pokemon/Icons/DEOXYS_2.png
 9e290135	1230	-	0	Graphics/Pokemon/Icons/DEOXYS_3.png
+2175f433	12058	0021_004.bin	3042448	Graphics/Pokemon/Icons/DEOXYS_4.png
 957963a5	1168	-	0	Graphics/Pokemon/Icons/DEWGONG.png
 cd0307d5	1184	-	0	Graphics/Pokemon/Icons/DEWOTT.png
 7530ef8a	724	-	0	Graphics/Pokemon/Icons/DEWPIDER.png
@@ -14951,6 +15007,7 @@ db1924f6	1225	-	0	Graphics/Pokemon/Icons/DUSKNOIR.png
 2e7ccecb	1242	-	0	Graphics/Pokemon/Icons/ELECTIVIRE.png
 34855f71	1019	-	0	Graphics/Pokemon/Icons/ELECTRIKE.png
 039a8f89	784	-	0	Graphics/Pokemon/Icons/ELECTRODE.png
+3e82e883	12816	0021_004.bin	3054506	Graphics/Pokemon/Icons/ELECTRODE_1.png
 410cdb4d	982	-	0	Graphics/Pokemon/Icons/ELEKID.png
 09f591e2	980	-	0	Graphics/Pokemon/Icons/ELGYEM.png
 d58bff3f	1404	-	0	Graphics/Pokemon/Icons/EMBOAR.png
@@ -14989,6 +15046,7 @@ d9f867bb	1071	-	0	Graphics/Pokemon/Icons/FLABEBE_3.png
 f10a0182	2705	0019_002.bin	2322621	Graphics/Pokemon/Icons/FLAMIGO.png
 c302d6c5	1512	-	0	Graphics/Pokemon/Icons/FLAPPLE.png
 d98b0b84	1029	-	0	Graphics/Pokemon/Icons/FLAREON.png
+74ea750c	16409	0021_004.bin	3067322	Graphics/Pokemon/Icons/FLAREON_1.png
 7c1e4c39	1053	-	0	Graphics/Pokemon/Icons/FLETCHINDER.png
 30d42309	743	-	0	Graphics/Pokemon/Icons/FLETCHLING.png
 6392567a	1752	0019_002.bin	2325326	Graphics/Pokemon/Icons/FLITTLE.png
@@ -15044,8 +15102,10 @@ f8ebdb11	13449	-	0	Graphics/Pokemon/Icons/GARDEVOIR_2.png
 0ad38c3a	1204	-	0	Graphics/Pokemon/Icons/GASTRODON_1.png
 05710a9c	1105	-	0	Graphics/Pokemon/Icons/GENESECT.png
 4de63fd1	1163	-	0	Graphics/Pokemon/Icons/GENGAR.png
+2d9f738c	11556	0021_004.bin	3083731	Graphics/Pokemon/Icons/GENGAR_2.png
 f918f9bc	847	-	0	Graphics/Pokemon/Icons/GEODUDE.png
 92dfe421	4808	0019_002.bin	2348726	Graphics/Pokemon/Icons/GHOLDENGO.png
+585d143a	15794	0021_004.bin	3095287	Graphics/Pokemon/Icons/GHOLDENGO_1.png
 a9dc40d0	921	-	0	Graphics/Pokemon/Icons/GIBLE.png
 7da74836	1372	-	0	Graphics/Pokemon/Icons/GIGALITH.png
 5c94fd9b	5958	0019_002.bin	2353534	Graphics/Pokemon/Icons/GIMMIGHOUL.png
@@ -15134,6 +15194,7 @@ eac4aa86	1444	-	0	Graphics/Pokemon/Icons/HOOPA_1.png
 23ef6bf9	1086	-	0	Graphics/Pokemon/Icons/HOPPIP.png
 ed261b4a	1032	-	0	Graphics/Pokemon/Icons/HORSEA.png
 03afc2c4	1172	-	0	Graphics/Pokemon/Icons/HOUNDOOM.png
+9c217d1f	15299	0021_004.bin	3111081	Graphics/Pokemon/Icons/HOUNDOOM_2.png
 53091cd5	1045	-	0	Graphics/Pokemon/Icons/HOUNDOUR.png
 9dc0cb6d	2723	0019_002.bin	2385039	Graphics/Pokemon/Icons/HOUNDSTONE.png
 f8688d09	1299	-	0	Graphics/Pokemon/Icons/HUNTAIL.png
@@ -15182,6 +15243,7 @@ fda90cb9	952	-	0	Graphics/Pokemon/Icons/KABUTOPS.png
 33ac80d1	1381	-	0	Graphics/Pokemon/Icons/KELDEO_1.png
 9ab1ec74	1902	0019_002.bin	2454724	Graphics/Pokemon/Icons/KILOWATTREL.png
 08c1ea1a	5244	0019_002.bin	2456626	Graphics/Pokemon/Icons/KINGAMBIT.png
+2c82d1ff	12405	0021_004.bin	3126380	Graphics/Pokemon/Icons/KINGAMBIT_1.png
 e650b6e4	1083	-	0	Graphics/Pokemon/Icons/KINGDRA.png
 973d248b	1107	-	0	Graphics/Pokemon/Icons/KINGLER.png
 ce82eb8a	1070	-	0	Graphics/Pokemon/Icons/KIRLIA.png
@@ -15217,6 +15279,7 @@ da66de3b	1564	-	0	Graphics/Pokemon/Icons/LANDORUS_1.png
 2155f6a4	1158	-	0	Graphics/Pokemon/Icons/LATIOS.png
 16aa6599	1270	-	0	Graphics/Pokemon/Icons/LEAFEON.png
 ebdbee58	1081	-	0	Graphics/Pokemon/Icons/LEAVANNY.png
+eb889fb5	11481	0021_004.bin	3138785	Graphics/Pokemon/Icons/LEAVANNY_1.png
 a4d98ee0	1381	0019_002.bin	2479878	Graphics/Pokemon/Icons/LECHONK.png
 fc7fc85e	1054	-	0	Graphics/Pokemon/Icons/LEDIAN.png
 871d6466	992	-	0	Graphics/Pokemon/Icons/LEDYBA.png
@@ -15236,6 +15299,7 @@ fc0b1bf6	1223	-	0	Graphics/Pokemon/Icons/LOPUNNY.png
 16e08739	845	-	0	Graphics/Pokemon/Icons/LOTAD.png
 3305aa3a	1253	-	0	Graphics/Pokemon/Icons/LOUDRED.png
 a8f09c43	1066	-	0	Graphics/Pokemon/Icons/LUCARIO.png
+6e299bf3	11473	0021_004.bin	3150266	Graphics/Pokemon/Icons/LUCARIO_2.png
 781c0909	1267	-	0	Graphics/Pokemon/Icons/LUDICOLO.png
 67377e67	1274	-	0	Graphics/Pokemon/Icons/LUGIA.png
 a304c5c5	1266	-	0	Graphics/Pokemon/Icons/LUMINEON.png
@@ -15289,6 +15353,7 @@ b1eb8a70	1077	-	0	Graphics/Pokemon/Icons/MELOETTA.png
 72a5ffef	1291	-	0	Graphics/Pokemon/Icons/MELOETTA_1.png
 c45dd617	1094	-	0	Graphics/Pokemon/Icons/MELTAN.png
 c0df07d1	5171	0019_002.bin	2503312	Graphics/Pokemon/Icons/MEOWSCARADA.png
+aa87afdd	14675	0021_004.bin	3161739	Graphics/Pokemon/Icons/MEOWSCARADA_1.png
 c5b182e3	998	-	0	Graphics/Pokemon/Icons/MEOWSTIC.png
 950b519a	952	-	0	Graphics/Pokemon/Icons/MEOWSTIC_female.png
 c8619e88	991	-	0	Graphics/Pokemon/Icons/MEOWTH.png
@@ -15298,6 +15363,7 @@ c8619e88	991	-	0	Graphics/Pokemon/Icons/MEOWTH.png
 b6a2c3e0	1273	-	0	Graphics/Pokemon/Icons/METANG.png
 b227e113	821	-	0	Graphics/Pokemon/Icons/METAPOD.png
 1c693efb	1013	-	0	Graphics/Pokemon/Icons/MEW.png
+568c1aef	14317	0021_004.bin	3176414	Graphics/Pokemon/Icons/MEW_1.png
 af57392b	981	-	0	Graphics/Pokemon/Icons/MEWTWO.png
 41de711b	1040	-	0	Graphics/Pokemon/Icons/MIENFOO.png
 3d89c9ef	1253	-	0	Graphics/Pokemon/Icons/MIENSHAO.png
@@ -15311,6 +15377,8 @@ f3640ba6	1032	-	0	Graphics/Pokemon/Icons/MINCCINO.png
 715104d8	793	-	0	Graphics/Pokemon/Icons/MINIOR.png
 2b0a15ff	809	-	0	Graphics/Pokemon/Icons/MINIOR_1.png
 88bc4ecb	840	-	0	Graphics/Pokemon/Icons/MINIOR_2.png
+26d4f61d	14610	0021_004.bin	3190731	Graphics/Pokemon/Icons/MINIOR_20.png
+2efbdbe3	14882	0021_004.bin	3205341	Graphics/Pokemon/Icons/MINIOR_21.png
 a9f64b86	821	-	0	Graphics/Pokemon/Icons/MINIOR_3.png
 6b4942c3	823	-	0	Graphics/Pokemon/Icons/MINIOR_4.png
 2defd20a	801	-	0	Graphics/Pokemon/Icons/MINIOR_5.png
@@ -15329,6 +15397,7 @@ c9cca06e	927	-	0	Graphics/Pokemon/Icons/MORGREM.png
 7224a970	1235	-	0	Graphics/Pokemon/Icons/MORPEKO_1.png
 743ec6b3	1294	-	0	Graphics/Pokemon/Icons/MOTHIM.png
 b9f4b065	979	-	0	Graphics/Pokemon/Icons/MRMIME.png
+8033ab55	15718	0021_004.bin	3220223	Graphics/Pokemon/Icons/MRMIME_2.png
 b318bf87	1048	-	0	Graphics/Pokemon/Icons/MRRIME.png
 f23d1180	904	-	0	Graphics/Pokemon/Icons/MUDBRAY.png
 4f2afa11	1038	-	0	Graphics/Pokemon/Icons/MUDKIP.png
@@ -15439,6 +15508,7 @@ ce2e5e84	987	-	0	Graphics/Pokemon/Icons/POOCHYENA.png
 40c965c2	839	-	0	Graphics/Pokemon/Icons/POPPLIO.png
 0dba83d4	971	-	0	Graphics/Pokemon/Icons/PORYGON.png
 bb128947	918	-	0	Graphics/Pokemon/Icons/PORYGON2.png
+b5c8b273	13425	0021_004.bin	3235941	Graphics/Pokemon/Icons/PORYGON2_1.png
 70d8540d	1025	-	0	Graphics/Pokemon/Icons/PORYGONZ.png
 bbad36d5	1226	-	0	Graphics/Pokemon/Icons/PRIMARINA.png
 e6293f6b	1053	-	0	Graphics/Pokemon/Icons/PRIMEAPE.png
@@ -15483,11 +15553,13 @@ f14db160	956	-	0	Graphics/Pokemon/Icons/REMORAID.png
 960a1f3f	1391	-	0	Graphics/Pokemon/Icons/RESHIRAM.png
 349c910d	1358	-	0	Graphics/Pokemon/Icons/REUNICLUS.png
 1c982be4	6488	0019_002.bin	2599061	Graphics/Pokemon/Icons/REVAVROOM.png
+9d6b76a0	16253	0021_004.bin	3249366	Graphics/Pokemon/Icons/REVAVROOM_1.png
 26421482	1093	-	0	Graphics/Pokemon/Icons/RHYDON.png
 ce25cc14	904	-	0	Graphics/Pokemon/Icons/RHYHORN.png
 c4150690	1315	-	0	Graphics/Pokemon/Icons/RHYPERIOR.png
 3a12dbb9	824	-	0	Graphics/Pokemon/Icons/RIBOMBEE.png
 8588a4de	1295	-	0	Graphics/Pokemon/Icons/RILLABOOM.png
+88c46715	16526	0021_004.bin	3265619	Graphics/Pokemon/Icons/RILLABOOM_1.png
 dca03694	945	-	0	Graphics/Pokemon/Icons/RIOLU.png
 8e5aa9cf	7665	0019_002.bin	2605549	Graphics/Pokemon/Icons/ROARINGMOON.png
 f2cde4fb	968	-	0	Graphics/Pokemon/Icons/ROCKRUFF.png
@@ -15661,6 +15733,7 @@ afcfa53e	1033	-	0	Graphics/Pokemon/Icons/TAPUFINI.png
 58036f9d	2116	0019_002.bin	2664290	Graphics/Pokemon/Icons/TAROUNTULA.png
 838251f1	1258	0019_002.bin	2666406	Graphics/Pokemon/Icons/TATSUGIRI.png
 7506e02c	1125	-	0	Graphics/Pokemon/Icons/TAUROS.png
+aa7b8265	15312	0021_004.bin	3282145	Graphics/Pokemon/Icons/TAUROS_4.png
 283f179b	1007	-	0	Graphics/Pokemon/Icons/TEDDIURSA.png
 a446b147	1070	-	0	Graphics/Pokemon/Icons/TENTACOOL.png
 48e26bf6	1228	-	0	Graphics/Pokemon/Icons/TENTACRUEL.png
@@ -15674,8 +15747,10 @@ d9854f0c	1857	-	0	Graphics/Pokemon/Icons/THUNDURUS_1.png
 82a365b5	1300	-	0	Graphics/Pokemon/Icons/THWACKEY.png
 f7692adc	1134	-	0	Graphics/Pokemon/Icons/TIMBURR.png
 decf2d2e	6744	0019_002.bin	2669852	Graphics/Pokemon/Icons/TINGLU.png
+108e3aac	13491	0021_004.bin	3297457	Graphics/Pokemon/Icons/TINGLU_1.png
 8b3b3860	1792	0019_002.bin	2676596	Graphics/Pokemon/Icons/TINKATINK.png
 5184782a	8276	0019_002.bin	2678388	Graphics/Pokemon/Icons/TINKATON.png
+dbd273a4	15220	0021_004.bin	3310948	Graphics/Pokemon/Icons/TINKATON_1.png
 96ffca41	2425	0019_002.bin	2686664	Graphics/Pokemon/Icons/TINKATUFF.png
 f6810972	1031	-	0	Graphics/Pokemon/Icons/TIRTOUGA.png
 560c19cc	3684	0019_002.bin	2689089	Graphics/Pokemon/Icons/TOEDSCOOL.png
@@ -15697,6 +15772,7 @@ af2e9e01	747	-	0	Graphics/Pokemon/Icons/TOXEL.png
 0d03a82d	1099	-	0	Graphics/Pokemon/Icons/TOXICROAK.png
 bfa18e2f	1003	-	0	Graphics/Pokemon/Icons/TOXTRICITY.png
 986a8adc	1013	-	0	Graphics/Pokemon/Icons/TOXTRICITY_1.png
+d67f97a2	13520	0021_004.bin	3326168	Graphics/Pokemon/Icons/TOXTRICITY_2.png
 372b96d9	1001	-	0	Graphics/Pokemon/Icons/TRANQUILL.png
 fa1cc1f1	955	-	0	Graphics/Pokemon/Icons/TRAPINCH.png
 5d63b2f9	982	-	0	Graphics/Pokemon/Icons/TREECKO.png
@@ -15808,11 +15884,13 @@ e2d7b3cd	852	-	0	Graphics/Pokemon/Icons/WEEDLE.png
 e75a1dbd	1092	-	0	Graphics/Pokemon/Icons/WEEPINBELL.png
 2a768629	1090	-	0	Graphics/Pokemon/Icons/WEEPINBELL_shadow.png
 01a38e31	1180	-	0	Graphics/Pokemon/Icons/WEEZING.png
+2425d1d9	17724	0021_004.bin	3339688	Graphics/Pokemon/Icons/WEEZING_2.png
 8e6c5922	1225	-	0	Graphics/Pokemon/Icons/WHIMSICOTT.png
 0d522f87	1177	-	0	Graphics/Pokemon/Icons/WHIRLIPEDE.png
 2680f0f2	1163	-	0	Graphics/Pokemon/Icons/WHISCASH.png
 05e63f49	912	-	0	Graphics/Pokemon/Icons/WHISMUR.png
 6f20a696	1006	-	0	Graphics/Pokemon/Icons/WIGGLYTUFF.png
+dce56727	16822	0021_004.bin	3357412	Graphics/Pokemon/Icons/WIGGLYTUFF_1.png
 2cf35914	969	0019_002.bin	2721178	Graphics/Pokemon/Icons/WIGLETT.png
 78118e87	781	-	0	Graphics/Pokemon/Icons/WIMPOD.png
 08d93193	1069	-	0	Graphics/Pokemon/Icons/WINGULL.png
@@ -15842,6 +15920,7 @@ e32dcbd6	1560	-	0	Graphics/Pokemon/Icons/YANMEGA.png
 3511d636	1145	-	0	Graphics/Pokemon/Icons/YVELTAL.png
 bf5a4e5f	1110	-	0	Graphics/Pokemon/Icons/ZACIAN.png
 d55dcc47	1120	-	0	Graphics/Pokemon/Icons/ZACIAN_1.png
+499b6d6f	12372	0021_004.bin	3374234	Graphics/Pokemon/Icons/ZACIAN_2.png
 5006fad4	1124	-	0	Graphics/Pokemon/Icons/ZAMAZENTA.png
 24fd6d28	1240	-	0	Graphics/Pokemon/Icons/ZAMAZENTA_1.png
 78898aff	1121	-	0	Graphics/Pokemon/Icons/ZANGOOSE.png
@@ -15927,7 +16006,7 @@ f7027e7a	190757	-	0	Graphics/Tilesets/Viciaos_OP_Mar.png
 ba176690	50490	-	0	Graphics/Tilesets/Viciaos_Peak_Interior.png
 a43a022e	341048	-	0	Graphics/Tilesets/Viciaos_Piltover.png
 e268fdcb	178088	-	0	Graphics/Tilesets/Viciaos_PunkHazard.png
-75060abe	234573	-	0	Graphics/Tilesets/Viciaos_PVictoria.png
+a63c771a	345559	0021_004.bin	3386606	Graphics/Tilesets/Viciaos_PVictoria.png
 f33b184c	111399	-	0	Graphics/Tilesets/Viciaos_Rivendel.png
 fa239555	88402	-	0	Graphics/Tilesets/Viciaos_Ruta3.png
 dfafd132	232615	-	0	Graphics/Tilesets/Viciaos_TierrasRojas.png
@@ -16089,6 +16168,10 @@ bb1a5cea	95050	-	0	Graphics/Trainers/HD_LIDER_06.png
 d97d83c6	68333	-	0	Graphics/Trainers/HD_LIDER_08.png
 7a958272	58079	-	0	Graphics/Trainers/HD_LIDER_09.png
 770e16ff	117370	-	0	Graphics/Trainers/HD_LIDER_11.png
+814f0e9f	61181	0021_004.bin	3732165	Graphics/Trainers/HD_LIGA_01.png
+37d82bba	79541	0021_004.bin	3793346	Graphics/Trainers/HD_LIGA_02.png
+8565a767	66604	0021_004.bin	3872887	Graphics/Trainers/HD_LIGA_03.png
+0dfe04cd	61298	0021_004.bin	3939491	Graphics/Trainers/HD_LIGA_04.png
 86a227ba	46514	-	0	Graphics/Trainers/HD_LISANNA_STRAUSS.png
 41358939	49049	-	0	Graphics/Trainers/HD_LOKE.png
 b589bd20	59139	-	0	Graphics/Trainers/HD_LOL_ELMILLOR.png
