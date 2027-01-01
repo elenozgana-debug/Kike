@@ -1415,7 +1415,7 @@ e896196f	6087	-	0	Data/Map011.rxdata
 2ef2b97e	14184	-	0	Data/Map013.rxdata
 dc1af311	5900	-	0	Data/Map014.rxdata
 51a20c15	3901	-	0	Data/Map015.rxdata
-a5ddb847	35747	-	0	Data/Map016.rxdata
+da72a8a4	36198	0023_000.bin	0	Data/Map016.rxdata
 dcfafb90	19217	-	0	Data/Map017.rxdata
 b961a87f	50705	-	0	Data/Map018.rxdata
 c53e7ca1	25221	-	0	Data/Map019.rxdata
@@ -1439,8 +1439,8 @@ c49d957f	4362	-	0	Data/Map030.rxdata
 433b2310	4087	-	0	Data/Map037.rxdata
 6e21e055	38824	-	0	Data/Map038.rxdata
 dfcb6a17	40936	-	0	Data/Map039.rxdata
-a7ca1c2e	65271	-	0	Data/Map040.rxdata
-5092fc85	45042	-	0	Data/Map041.rxdata
+3735056e	65724	0023_000.bin	36198	Data/Map040.rxdata
+f28f5ddf	45493	0023_000.bin	101922	Data/Map041.rxdata
 2c1b443b	51371	-	0	Data/Map042.rxdata
 b0edd884	24922	-	0	Data/Map043.rxdata
 f6619cd7	18883	-	0	Data/Map044.rxdata
@@ -1482,7 +1482,7 @@ e7a6366d	4488	-	0	Data/Map077.rxdata
 4cd0f48e	3660	-	0	Data/Map080.rxdata
 21ac58ad	47609	-	0	Data/Map081.rxdata
 585e4227	67866	-	0	Data/Map082.rxdata
-930e0d88	64930	-	0	Data/Map083.rxdata
+56a726a5	65381	0023_000.bin	147415	Data/Map083.rxdata
 7d088085	132877	-	0	Data/Map084.rxdata
 dba40832	5757	0009_000.bin	17828	Data/Map085.rxdata
 997d6320	5370	-	0	Data/Map086.rxdata
@@ -1511,11 +1511,11 @@ bd47358a	33327	-	0	Data/Map108.rxdata
 ac806c48	39368	-	0	Data/Map109.rxdata
 25f8f142	19327	-	0	Data/Map110.rxdata
 8f688a98	51044	0007_000.bin	0	Data/Map111.rxdata
-4f4f55a6	90618	-	0	Data/Map112.rxdata
+b577e50e	91069	0023_000.bin	212796	Data/Map112.rxdata
 299720bc	50832	-	0	Data/Map113.rxdata
 5efc52e2	105830	-	0	Data/Map114.rxdata
 98fdcef3	54320	-	0	Data/Map115.rxdata
-344e1ec7	88046	-	0	Data/Map116.rxdata
+7832e2bb	88497	0023_000.bin	303865	Data/Map116.rxdata
 ded902ae	53865	-	0	Data/Map117.rxdata
 16a2797e	115501	-	0	Data/Map118.rxdata
 91e0759e	54982	-	0	Data/Map119.rxdata
@@ -1548,7 +1548,7 @@ b73a6c10	30058	-	0	Data/Map145.rxdata
 9b086430	37719	-	0	Data/Map146.rxdata
 983f1625	34920	-	0	Data/Map147.rxdata
 d407715e	43015	-	0	Data/Map148.rxdata
-2ee6a85c	58613	-	0	Data/Map149.rxdata
+430ca799	59064	0023_000.bin	392362	Data/Map149.rxdata
 c249fbd9	52431	-	0	Data/Map150.rxdata
 7ef00d9e	66152	0016_000.bin	21159	Data/Map151.rxdata
 312f20ce	71116	0016_000.bin	87311	Data/Map152.rxdata
@@ -1571,7 +1571,7 @@ de53f780	5737	-	0	Data/Map160.rxdata
 648d2265	141968	-	0	Data/Map169.rxdata
 54c1efce	64512	0021_003.bin	2244584	Data/Map170.rxdata
 ed3949e7	68396	0021_003.bin	2309096	Data/Map171.rxdata
-d7958964	73906	-	0	Data/Map172.rxdata
+fd33ba98	74357	0023_000.bin	451426	Data/Map172.rxdata
 176b6e27	71703	-	0	Data/Map173.rxdata
 07c5f1db	97187	0021_003.bin	2377492	Data/Map174.rxdata
 863122d6	5187	0009_000.bin	59866	Data/Map175.rxdata
@@ -1583,11 +1583,11 @@ ddcf8c4b	10192	0022_003.bin	2736429	Data/Map180.rxdata
 f50ca53f	10450	0021_003.bin	2489658	Data/Map181.rxdata
 cffebe3d	10086	0021_003.bin	2500108	Data/Map182.rxdata
 33b039ca	8996	0021_003.bin	2510194	Data/Map183.rxdata
-ac8a81f5	45553	0022_003.bin	2746621	Data/Map184.rxdata
-fffa523d	71877	0022_003.bin	2792174	Data/Map185.rxdata
+0cef6f18	45553	0023_000.bin	525783	Data/Map184.rxdata
+05fa4e9a	71877	0023_000.bin	571336	Data/Map185.rxdata
 7053aa19	75523	0022_003.bin	2864051	Data/Map186.rxdata
-54d65300	76420	0022_003.bin	2939574	Data/Map187.rxdata
-c21da2f6	75523	0022_003.bin	3015994	Data/Map188.rxdata
+4aaae15b	76420	0023_000.bin	643213	Data/Map187.rxdata
+edcdaf41	75523	0023_000.bin	719633	Data/Map188.rxdata
 a1193482	5189	0009_000.bin	65053	Data/Map189.rxdata
 a2ba7976	5452	0009_000.bin	70242	Data/Map190.rxdata
 bd4d8d1a	5363	-	0	Data/Map191.rxdata
@@ -1626,7 +1626,7 @@ e7420b98	3893780	0019_001.bin	0	Data/novena_dibujos.dat
 24f58009	1728	-	0	Data/phone.dat
 2fa9c141	1010091	-	0	Data/PkmnAnimations.rxdata
 458d4f50	1463	-	0	Data/player_metadata.dat
-a1872914	717640	0022_003.bin	3241589	Data/PluginScripts.rxdata
+a9e0ac65	719546	0023_000.bin	795156	Data/PluginScripts.rxdata
 a3fa20f4	2724	-	0	Data/regional_dexes.dat
 85a8f88f	9093	-	0	Data/ribbons.dat
 982ce170	998932	-	0	Data/Scripts.rxdata
@@ -1635,7 +1635,7 @@ a3fa20f4	2724	-	0	Data/regional_dexes.dat
 e3841b40	816376	-	0	Data/species.dat
 9478d729	38096	-	0	Data/species_metrics.dat
 fcc8aa66	431	0021_003.bin	3255929	Data/States.rxdata
-bce93435	6734	0022_003.bin	3959229	Data/System.rxdata
+cd7bbabe	6734	0023_000.bin	1514702	Data/System.rxdata
 8784d7d0	481826	0022_004.bin	0	Data/Tilesets.rxdata
 773be31b	3347	0022_004.bin	481826	Data/town_map.dat
 8de86a34	352509	-	0	Data/trainer_lists.dat
