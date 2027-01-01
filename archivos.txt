@@ -23,6 +23,11 @@ b649c3bb	2128509	-	0	Audio/BGM/Discord.ogg
 e9036989	4401380	-	0	Audio/BGM/Dragon Force.ogg
 d43591f7	723514	-	0	Audio/BGM/Evolution.ogg
 5a50d100	2290660	-	0	Audio/BGM/Fairy Tail.ogg
+f90f6d00	887411	0022_000.bin	0	Audio/BGM/Final Grieta.ogg
+8c4b49c7	1479874	0022_000.bin	887411	Audio/BGM/Final Pedrito.ogg
+e0cacfca	4004715	0022_001.bin	0	Audio/BGM/Final Robot.ogg
+8a0af4c8	3874172	0022_002.bin	0	Audio/BGM/Final Santome.ogg
+46590b8a	2458977	0022_003.bin	0	Audio/BGM/Final Victoria.ogg
 037140f9	33032	-	0	Audio/BGM/Game Corner.mid
 8db77b68	12204	-	0	Audio/BGM/Gym.mid
 a11db526	3155731	-	0	Audio/BGM/Hala Madrid.ogg
@@ -1308,9 +1313,17 @@ de0fbd30	13146	-	0	Audio/SE/Cries/ZYGARDE.ogg
 3702c69f	9847	-	0	Audio/SE/Cries/ZYGARDE_1.ogg
 f8af73fb	15998	-	0	Audio/SE/Cries/ZYGARDE_2.ogg
 11972d7f	11935	-	0	Audio/SE/Cut.ogg
+fcc20ac2	8901	0022_003.bin	2458977	Audio/SE/DLC beso.ogg
+4056a918	22178	0022_003.bin	2467878	Audio/SE/DLC listo.ogg
 724f616b	10280	-	0	Audio/SE/Door enter.ogg
 7e97a388	19198	-	0	Audio/SE/Door exit.ogg
 3191c0e7	8033	-	0	Audio/SE/Exclaim.ogg
+ca88d7fa	13123	0022_003.bin	2490056	Audio/SE/Final corte.ogg
+243f1116	29263	0022_003.bin	2503179	Audio/SE/Final explosion.ogg
+3103a963	12765	0022_003.bin	2532442	Audio/SE/Final grieta.ogg
+bb76cfe5	18836	0022_003.bin	2545207	Audio/SE/Final viento 1.ogg
+789e44f6	35652	0022_003.bin	2564043	Audio/SE/Final viento 2.ogg
+7aa8c307	53943	0022_003.bin	2599695	Audio/SE/Final viento 3.ogg
 959a22cb	9209	-	0	Audio/SE/Fly.ogg
 5aeacb64	12055	-	0	Audio/SE/GUI menu close.ogg
 979a7f3c	10081	-	0	Audio/SE/GUI menu open.ogg
@@ -1381,13 +1394,13 @@ fedf7a4c	1574	0021_003.bin	2192079	Data/Actors.rxdata
 c1c0e6cb	2498	-	0	Data/berry_plants.dat
 9bd8241d	182	-	0	Data/Classes.rxdata
 9970b0e6	2547	0021_003.bin	2218667	Data/CommonEvents.rxdata
-f0ef7e24	15220	-	0	Data/encounters.dat
+faf68813	15564	0022_003.bin	2653638	Data/encounters.dat
 6d73c6cf	541	0021_003.bin	2221214	Data/Enemies.rxdata
 abc9e594	151939	0020_000.bin	0	Data/items.dat
 ff81b687	428	0021_003.bin	2221755	Data/Items.rxdata
 f97a9d6c	4	-	0	Data/map_connections.dat
-76d456e4	22401	0021_003.bin	2222183	Data/map_metadata.dat
-b06f08f4	46114	-	0	Data/Map001.rxdata
+de77121d	22943	0022_003.bin	2669202	Data/map_metadata.dat
+d3f6c2cf	44284	0022_003.bin	2692145	Data/Map001.rxdata
 30f3be96	4667	-	0	Data/Map002.rxdata
 e5b56035	4702	-	0	Data/Map003.rxdata
 a406f7c8	4226	-	0	Data/Map004.rxdata
@@ -1566,15 +1579,15 @@ d7958964	73906	-	0	Data/Map172.rxdata
 37e69168	4150	-	0	Data/Map177.rxdata
 94308330	4130	-	0	Data/Map178.rxdata
 7d4db325	4787	0021_003.bin	2474679	Data/Map179.rxdata
-0f11d0a0	10192	0021_003.bin	2479466	Data/Map180.rxdata
+ddcf8c4b	10192	0022_003.bin	2736429	Data/Map180.rxdata
 f50ca53f	10450	0021_003.bin	2489658	Data/Map181.rxdata
 cffebe3d	10086	0021_003.bin	2500108	Data/Map182.rxdata
 33b039ca	8996	0021_003.bin	2510194	Data/Map183.rxdata
-6767babf	41470	-	0	Data/Map184.rxdata
-41990ef8	63658	-	0	Data/Map185.rxdata
-e5e5dbc6	69157	-	0	Data/Map186.rxdata
-bd820030	70070	-	0	Data/Map187.rxdata
-98796105	69165	-	0	Data/Map188.rxdata
+ac8a81f5	45553	0022_003.bin	2746621	Data/Map184.rxdata
+fffa523d	71877	0022_003.bin	2792174	Data/Map185.rxdata
+7053aa19	75523	0022_003.bin	2864051	Data/Map186.rxdata
+54d65300	76420	0022_003.bin	2939574	Data/Map187.rxdata
+c21da2f6	75523	0022_003.bin	3015994	Data/Map188.rxdata
 a1193482	5189	0009_000.bin	65053	Data/Map189.rxdata
 a2ba7976	5452	0009_000.bin	70242	Data/Map190.rxdata
 bd4d8d1a	5363	-	0	Data/Map191.rxdata
@@ -1597,8 +1610,13 @@ ab7f2b81	8290	0020_000.bin	276714	Data/Map203.rxdata
 cf764bdd	10294	0020_000.bin	334218	Data/Map208.rxdata
 70ad391c	17156	0020_000.bin	344512	Data/Map209.rxdata
 c11c38e3	17079	0020_000.bin	361668	Data/Map210.rxdata
-0590c8d5	31412	0021_003.bin	2519190	Data/Map211.rxdata
-45b3e40b	9835	0021_003.bin	2550602	Data/MapInfos.rxdata
+a68df4d6	31685	0022_003.bin	3091517	Data/Map211.rxdata
+570f4f8d	10809	0022_003.bin	3123202	Data/Map212.rxdata
+a6860abc	44387	0022_003.bin	3134011	Data/Map213.rxdata
+1cd575ce	27723	0022_003.bin	3178398	Data/Map214.rxdata
+590a4b7f	14671	0022_003.bin	3206121	Data/Map215.rxdata
+bb4f3e2b	10709	0022_003.bin	3220792	Data/Map216.rxdata
+c19bdb72	10088	0022_003.bin	3231501	Data/MapInfos.rxdata
 e2215489	1350311	-	0	Data/messages.dat
 6a6671ac	383	-	0	Data/metadata.dat
 d2d4fd81	2907	-	0	Data/move2anim.dat
@@ -1608,7 +1626,7 @@ e7420b98	3893780	0019_001.bin	0	Data/novena_dibujos.dat
 24f58009	1728	-	0	Data/phone.dat
 2fa9c141	1010091	-	0	Data/PkmnAnimations.rxdata
 458d4f50	1463	-	0	Data/player_metadata.dat
-6d94952b	695115	0021_003.bin	2560437	Data/PluginScripts.rxdata
+a1872914	717640	0022_003.bin	3241589	Data/PluginScripts.rxdata
 a3fa20f4	2724	-	0	Data/regional_dexes.dat
 85a8f88f	9093	-	0	Data/ribbons.dat
 982ce170	998932	-	0	Data/Scripts.rxdata
@@ -1617,9 +1635,9 @@ a3fa20f4	2724	-	0	Data/regional_dexes.dat
 e3841b40	816376	-	0	Data/species.dat
 9478d729	38096	-	0	Data/species_metrics.dat
 fcc8aa66	431	0021_003.bin	3255929	Data/States.rxdata
-17196eb2	6575	0021_003.bin	3256360	Data/System.rxdata
-dde90d40	471724	0021_003.bin	3262935	Data/Tilesets.rxdata
-ba7504c1	3299	0021_003.bin	3734659	Data/town_map.dat
+bce93435	6734	0022_003.bin	3959229	Data/System.rxdata
+8784d7d0	481826	0022_004.bin	0	Data/Tilesets.rxdata
+773be31b	3347	0022_004.bin	481826	Data/town_map.dat
 8de86a34	352509	-	0	Data/trainer_lists.dat
 20014e28	6200	-	0	Data/trainer_types.dat
 d5018fbf	2657	-	0	Data/trainers.dat
@@ -2166,6 +2184,12 @@ e29a9a82	16865	0007_000.bin	1442976	Graphics/Battlebacks/v_bosque_base0.png
 7de7dbbd	12423	0007_000.bin	1688753	Graphics/Battlebacks/v_cueva_base0.png
 9f17281c	10058	0007_000.bin	1701176	Graphics/Battlebacks/v_cueva_base1.png
 6fb056ab	66954	0007_000.bin	1711234	Graphics/Battlebacks/v_cueva_bg.png
+a946295b	8214	0022_004.bin	485173	Graphics/Battlebacks/v_cuevaminecraft_base0.png
+98f35fb9	7400	0022_004.bin	493387	Graphics/Battlebacks/v_cuevaminecraft_base1.png
+917136c3	17353	0022_004.bin	500787	Graphics/Battlebacks/v_cuevaminecraft_bg.png
+43ef8798	6828	0022_004.bin	518140	Graphics/Battlebacks/v_cumbre_base0.png
+c363ff6c	6642	0022_004.bin	524968	Graphics/Battlebacks/v_cumbre_base1.png
+1d3857ae	20739	0022_004.bin	531610	Graphics/Battlebacks/v_cumbre_bg.png
 278fd884	14779	0007_000.bin	1778188	Graphics/Battlebacks/v_deshielo_base0.png
 a5eefa30	12143	0007_000.bin	1792967	Graphics/Battlebacks/v_deshielo_base1.png
 05255094	90691	0007_000.bin	1805110	Graphics/Battlebacks/v_deshielo_bg.png
@@ -2193,6 +2217,9 @@ a5f06f06	72469	0007_000.bin	2533748	Graphics/Battlebacks/v_isladesierto_bg.png
 41482214	13231	0007_000.bin	2606217	Graphics/Battlebacks/v_islahelada_base0.png
 a4fe549c	10536	0007_000.bin	2619448	Graphics/Battlebacks/v_islahelada_base1.png
 b7baad43	80710	0007_000.bin	2629984	Graphics/Battlebacks/v_islahelada_bg.png
+ca526f66	7862	0022_004.bin	552349	Graphics/Battlebacks/v_islaminecraft_base0.png
+43405572	7202	0022_004.bin	560211	Graphics/Battlebacks/v_islaminecraft_base1.png
+901759f0	24943	0022_004.bin	567413	Graphics/Battlebacks/v_islaminecraft_bg.png
 64547ee9	11901	0007_000.bin	2710694	Graphics/Battlebacks/v_islavolcan_base0.png
 1d7c0f48	9791	0007_000.bin	2722595	Graphics/Battlebacks/v_islavolcan_base1.png
 574af8ef	51394	0007_000.bin	2732386	Graphics/Battlebacks/v_islavolcan_bg.png
@@ -6099,6 +6126,7 @@ f40d51f7	9404	-	0	Graphics/Characters/Estatua_681.png
 ead3ad77	10510	-	0	Graphics/Characters/evarista.png
 51448063	9655	-	0	Graphics/Characters/exorcista.png
 5e2ffb08	9753	-	0	Graphics/Characters/explorador.png
+4e34719e	79246	0022_004.bin	592356	Graphics/Characters/Final_Grieta.png
 f8ea5452	8830	-	0	Graphics/Characters/flautista.png
 e34965fb	9977	-	0	Graphics/Characters/flecha.png
 d39cb572	9261	-	0	Graphics/Characters/fotografa.png
@@ -6233,6 +6261,7 @@ bd660d6e	202621	-	0	Graphics/Characters/HD_Anillo_Gandalf.png
 708df2d7	190199	-	0	Graphics/Characters/HD_Bind_Vecino_1.png
 b33e43b5	189300	-	0	Graphics/Characters/HD_Bind_Vecino_2.png
 9af23430	11887	-	0	Graphics/Characters/HD_Bomba_Pintura.png
+30621ace	42606	0022_004.bin	671602	Graphics/Characters/HD_Bot.png
 bf5e824c	32788	-	0	Graphics/Characters/HD_Carta_Pokemon.png
 9f06b730	16866	-	0	Graphics/Characters/HD_Cartel_Fosiles.png
 75d97e6c	146470	0021_003.bin	3935267	Graphics/Characters/HD_Casino_Azafata_1.png
@@ -6410,6 +6439,7 @@ c22504b7	148285	-	0	Graphics/Characters/HD_RealMadrid_Jude_Bellingham.png
 90c2b810	194402	-	0	Graphics/Characters/HD_Ruta2_Enfermera.png
 86fbbdeb	170115	-	0	Graphics/Characters/HD_Ruta2_Inventora.png
 81c0d6b2	170553	-	0	Graphics/Characters/HD_Ruta3_Ventero.png
+f51cf789	768974	0022_004.bin	714208	Graphics/Characters/HD_Santome.png
 ac8feee9	185979	-	0	Graphics/Characters/HD_Senador_Falacio.png
 35a94865	268827	-	0	Graphics/Characters/HD_Smurff_Capitan.png
 e31e50d0	217559	-	0	Graphics/Characters/HD_Smurff_Hombre.png
@@ -6585,6 +6615,10 @@ ea970132	3485	-	0	Graphics/Characters/masterBall.png
 050d27e3	17369	-	0	Graphics/Characters/matonCaballo.png
 04aa89e1	9252	-	0	Graphics/Characters/maximo.png
 8000fc6a	9851	-	0	Graphics/Characters/maybelle.png
+c977a745	6437	0022_004.bin	1483182	Graphics/Characters/MC_Cofre.png
+979aeaac	6889	0022_004.bin	1489619	Graphics/Characters/MC_Diamante.png
+7a5d7100	7093	0022_004.bin	1496508	Graphics/Characters/MC_Piedra.png
+51f5f5d3	6374	0022_004.bin	1503601	Graphics/Characters/MC_Tronco.png
 d9545fc5	11049	-	0	Graphics/Characters/medium.png
 959dbda7	7947	-	0	Graphics/Characters/mediuma.png
 949265d9	15071	-	0	Graphics/Characters/megaAstrem.png
@@ -8292,6 +8326,9 @@ ee24bb19	8860	-	0	Graphics/Pictures/Discord/si_sel.png
 6b9ced75	39899	-	0	Graphics/Pictures/Discord/solicitud_Hector.png
 7c55228e	38741	-	0	Graphics/Pictures/Discord/solicitud_Legui.png
 1028e616	40839	-	0	Graphics/Pictures/Discord/solicitud_X.png
+fcd85c15	184789	0022_004.bin	1509975	Graphics/Pictures/DLC/corazon.png
+10c0a663	6127	0022_004.bin	1694764	Graphics/Pictures/DLC/corazoncito.png
+d1557a3c	53642	0022_004.bin	1700891	Graphics/Pictures/DLC/descarga.png
 1a514931	640	-	0	Graphics/Pictures/downarrow.png
 bd3ed61a	5232	-	0	Graphics/Pictures/evolutionbg.png
 f5ba8419	8852	-	0	Graphics/Pictures/Examen/bien.png
@@ -8383,6 +8420,12 @@ e2f67ec6	29660	-	0	Graphics/Pictures/FF7/Summary/bg_learnmove.png
 31b7da95	6378	-	0	Graphics/Pictures/FF7/Summary/cursor_move.png
 752ed272	6164	-	0	Graphics/Pictures/FF7/Summary/cursor_ribbon.png
 4bfb42ee	5875	-	0	Graphics/Pictures/FF7/Summary/overlay_exp.png
+c92ebbe5	393859	0022_004.bin	1754533	Graphics/Pictures/Final/cielo.png
+b0991845	1101554	0022_004.bin	2148392	Graphics/Pictures/Final/jinete.png
+c39f70f8	89971	0022_004.bin	3249946	Graphics/Pictures/Final/jinete_sombra.png
+64e62333	687257	0022_004.bin	3339917	Graphics/Pictures/Final/nubes.png
+d7a90b49	592840	0022_005.bin	0	Graphics/Pictures/Final/pedrito.png
+d091965f	348439	0022_005.bin	592840	Graphics/Pictures/Final/pedrito_combate.png
 73b9b74c	8609	-	0	Graphics/Pictures/Fosiles/fosil_burbuja.png
 932e82d3	98249	-	0	Graphics/Pictures/Fosiles/fosil_chispas.png
 daa9ff5e	7829	-	0	Graphics/Pictures/Fosiles/fosil_cristal.png
@@ -8468,7 +8511,7 @@ f377c757	1330	-	0	Graphics/Pictures/Mail/mail_HEARTMAIL.png
 80d74b42	2289	-	0	Graphics/Pictures/Mail/mail_SPACEMAIL.png
 e152ecea	992	-	0	Graphics/Pictures/Mail/mail_STEELMAIL.png
 6f8b3684	3125	-	0	Graphics/Pictures/Mail/mail_TUNNELMAIL.png
-effbe9fb	32284	-	0	Graphics/Pictures/mapa_region.png
+c6ccdde8	34406	0022_005.bin	941279	Graphics/Pictures/mapa_region.png
 c2ef4784	2078	-	0	Graphics/Pictures/mapbg.png
 5fa5bfe8	414	-	0	Graphics/Pictures/mapCursor.png
 3d322859	558	-	0	Graphics/Pictures/mapFly.png
@@ -8881,6 +8924,7 @@ c9ecd929	387785	-	0	Graphics/Pictures/VS/retrato_MODRIC.png
 e3d910db	392179	-	0	Graphics/Pictures/VS/retrato_NISSASTER.png
 5f5f3de6	569798	-	0	Graphics/Pictures/VS/retrato_NISSASTER_ZELING.png
 756fc81e	297704	-	0	Graphics/Pictures/VS/retrato_PAULIE.png
+7cc1fab0	295744	0022_005.bin	975685	Graphics/Pictures/VS/retrato_PEDRITO.png
 4f4675a4	199661	-	0	Graphics/Pictures/VS/retrato_PEDRO_SANCHEZ.png
 d9125a7f	392436	-	0	Graphics/Pictures/VS/retrato_PELL.png
 8720837d	504348	-	0	Graphics/Pictures/VS/retrato_PEREZ.png
@@ -8891,6 +8935,7 @@ a96c03c2	421720	-	0	Graphics/Pictures/VS/retrato_PROFESOR.png
 54dc507d	253708	-	0	Graphics/Pictures/VS/retrato_ROGUE.png
 bb75788d	332913	-	0	Graphics/Pictures/VS/retrato_SAM.png
 a2a550a6	212106	-	0	Graphics/Pictures/VS/retrato_SANJI.png
+02df4b52	365266	0022_005.bin	1271429	Graphics/Pictures/VS/retrato_SANTOME.png
 1fc15f14	396787	-	0	Graphics/Pictures/VS/retrato_SMOKER.png
 0c9743be	690405	-	0	Graphics/Pictures/VS/retrato_SMURFF_CAPITAN.png
 387954e5	452592	-	0	Graphics/Pictures/VS/retrato_SMURFF_HOMBRE.png
@@ -12601,7 +12646,7 @@ bff714f4	2426	-	0	Graphics/Pokemon/Front shiny/HAUNTER.png
 5c58eade	3572	-	0	Graphics/Pokemon/Front shiny/HAXORUS.png
 9a5709e2	3417	-	0	Graphics/Pokemon/Front shiny/HEATMOR.png
 2dba9d24	3146	-	0	Graphics/Pokemon/Front shiny/HEATRAN.png
-48ec3729	1055	-	0	Graphics/Pokemon/Front shiny/HELIOLISK.png
+b883fbf1	8204	0022_005.bin	1636695	Graphics/Pokemon/Front shiny/HELIOLISK.png
 ac390be9	718	-	0	Graphics/Pokemon/Front shiny/HELIOPTILE.png
 a65b5186	2791	-	0	Graphics/Pokemon/Front shiny/HERACROSS.png
 a52cee7d	2742	-	0	Graphics/Pokemon/Front shiny/HERACROSS_female.png
@@ -13572,7 +13617,7 @@ dc7c8c93	2378	-	0	Graphics/Pokemon/Front/CHARMELEON.png
 0fa345d7	845	-	0	Graphics/Pokemon/Front/CHESPIN.png
 4a930139	7021	-	0	Graphics/Pokemon/Front/CHEWTLE.png
 7f271ed7	3183	0019_002.bin	1885107	Graphics/Pokemon/Front/CHIENPAO.png
-44d0d5d7	62854	0021_004.bin	1606670	Graphics/Pokemon/Front/CHIENPAO_1.png
+7074d6b0	63185	0022_005.bin	1644899	Graphics/Pokemon/Front/CHIENPAO_1.png
 2d7f5145	1850	-	0	Graphics/Pokemon/Front/CHIKORITA.png
 e94b94f6	2230	-	0	Graphics/Pokemon/Front/CHIMCHAR.png
 b85265c6	1777	-	0	Graphics/Pokemon/Front/CHIMECHO.png
@@ -13895,7 +13940,7 @@ e2e5dd64	2466	-	0	Graphics/Pokemon/Front/HAUNTER.png
 5f4073bd	3682	-	0	Graphics/Pokemon/Front/HAXORUS.png
 d977dc3a	3520	-	0	Graphics/Pokemon/Front/HEATMOR.png
 66e759e9	3136	-	0	Graphics/Pokemon/Front/HEATRAN.png
-12f3b312	1042	-	0	Graphics/Pokemon/Front/HELIOLISK.png
+4631dadd	8034	0022_005.bin	1708084	Graphics/Pokemon/Front/HELIOLISK.png
 4e299220	718	-	0	Graphics/Pokemon/Front/HELIOPTILE.png
 431165de	2763	-	0	Graphics/Pokemon/Front/HERACROSS.png
 481b6f5a	2703	-	0	Graphics/Pokemon/Front/HERACROSS_female.png
@@ -14131,7 +14176,7 @@ f7bdccd9	846	-	0	Graphics/Pokemon/Front/MINIOR_7.png
 9e95d7f6	6515	0019_002.bin	2029436	Graphics/Pokemon/Front/MIRAIDON.png
 ea58b357	2011	-	0	Graphics/Pokemon/Front/MISDREAVUS.png
 7247b459	2584	-	0	Graphics/Pokemon/Front/MISMAGIUS.png
-b8cadc8f	50951	-	0	Graphics/Pokemon/Front/MISMAGIUS_1.png
+5e91e367	51230	0022_005.bin	1716118	Graphics/Pokemon/Front/MISMAGIUS_1.png
 168b1bc4	3068	-	0	Graphics/Pokemon/Front/MOLTRES.png
 c15434b7	2825	-	0	Graphics/Pokemon/Front/MONFERNO.png
 d15268ba	887	-	0	Graphics/Pokemon/Front/MORELULL.png
@@ -14175,7 +14220,7 @@ ac590bd4	1998	-	0	Graphics/Pokemon/Front/NINCADA.png
 86b2a435	1119	-	0	Graphics/Pokemon/Front/NOIBAT.png
 2369b44b	1859	-	0	Graphics/Pokemon/Front/NOIVERN.png
 becb0247	1894	-	0	Graphics/Pokemon/Front/NOSEPASS.png
-ed0ebf04	40784	-	0	Graphics/Pokemon/Front/NOSEPASS_1.png
+dbfd799d	40911	0022_005.bin	1767348	Graphics/Pokemon/Front/NOSEPASS_1.png
 d9022930	1825	-	0	Graphics/Pokemon/Front/NUMEL.png
 68ee6127	1824	-	0	Graphics/Pokemon/Front/NUMEL_female.png
 052d2ee1	2208	-	0	Graphics/Pokemon/Front/NUZLEAF.png
@@ -14260,14 +14305,14 @@ b58acead	1942	-	0	Graphics/Pokemon/Front/POOCHYENA.png
 9320554f	930	-	0	Graphics/Pokemon/Front/POPPLIO.png
 9610e07e	1736	-	0	Graphics/Pokemon/Front/PORYGON.png
 3da1086b	1809	-	0	Graphics/Pokemon/Front/PORYGON2.png
-67ccfd04	46374	0021_004.bin	2405792	Graphics/Pokemon/Front/PORYGON2_1.png
+2d68d8bc	46196	0022_005.bin	1808259	Graphics/Pokemon/Front/PORYGON2_1.png
 4637182f	1989	-	0	Graphics/Pokemon/Front/PORYGONZ.png
 b24fa54b	1771	-	0	Graphics/Pokemon/Front/PRIMARINA.png
 0272cddc	2876	-	0	Graphics/Pokemon/Front/PRIMEAPE.png
 add7dabb	2478	-	0	Graphics/Pokemon/Front/PRINPLUP.png
 8164b953	2511	-	0	Graphics/Pokemon/Front/PROBOPASS.png
 f5505632	1938	-	0	Graphics/Pokemon/Front/PSYDUCK.png
-6ec0d135	23979	-	0	Graphics/Pokemon/Front/PSYDUCK_1.png
+78c82ba7	24017	0022_005.bin	1854455	Graphics/Pokemon/Front/PSYDUCK_1.png
 c43dad79	834	-	0	Graphics/Pokemon/Front/PUMPKABOO.png
 8d712937	1784	-	0	Graphics/Pokemon/Front/PUPITAR.png
 1029089c	2134	-	0	Graphics/Pokemon/Front/PURRLOIN.png
@@ -14541,7 +14586,7 @@ af9282dd	3899	-	0	Graphics/Pokemon/Front/THUNDURUS_1.png
 bb199056	2366	-	0	Graphics/Pokemon/Front/THWACKEY.png
 4885dae6	2308	-	0	Graphics/Pokemon/Front/TIMBURR.png
 9c5fff96	3649	0019_002.bin	2129436	Graphics/Pokemon/Front/TINGLU.png
-f4e2a2df	47082	0021_004.bin	2644318	Graphics/Pokemon/Front/TINGLU_1.png
+52f8a581	47241	0022_005.bin	1878472	Graphics/Pokemon/Front/TINGLU_1.png
 c53699c2	1607	0019_002.bin	2133085	Graphics/Pokemon/Front/TINKATINK.png
 bbb097a8	3562	0019_002.bin	2134692	Graphics/Pokemon/Front/TINKATON.png
 1d6aa098	50725	0021_004.bin	2691400	Graphics/Pokemon/Front/TINKATON_1.png
@@ -14703,7 +14748,7 @@ c2171565	884	-	0	Graphics/Pokemon/Front/YUNGOOS.png
 0469ee6a	2233	-	0	Graphics/Pokemon/Front/YVELTAL.png
 736746db	15918	-	0	Graphics/Pokemon/Front/ZACIAN.png
 edcfb0af	2417	-	0	Graphics/Pokemon/Front/ZACIAN_1.png
-a76868ed	45381	0021_004.bin	2941992	Graphics/Pokemon/Front/ZACIAN_2.png
+9fccf87d	45340	0022_005.bin	1925713	Graphics/Pokemon/Front/ZACIAN_2.png
 6d8bc6ca	15878	-	0	Graphics/Pokemon/Front/ZAMAZENTA.png
 e9fd9aa9	2422	-	0	Graphics/Pokemon/Front/ZAMAZENTA_1.png
 bcbcea83	2884	-	0	Graphics/Pokemon/Front/ZANGOOSE.png
@@ -14867,7 +14912,7 @@ adca44a1	1038	-	0	Graphics/Pokemon/Icons/CHERRIM_1.png
 b83774cb	949	-	0	Graphics/Pokemon/Icons/CHESPIN.png
 699d2659	1322	-	0	Graphics/Pokemon/Icons/CHEWTLE.png
 40131467	6526	0019_002.bin	2245859	Graphics/Pokemon/Icons/CHIENPAO.png
-574be131	15234	0021_004.bin	3014057	Graphics/Pokemon/Icons/CHIENPAO_1.png
+99c24c0a	15449	0022_005.bin	1971053	Graphics/Pokemon/Icons/CHIENPAO_1.png
 8d17897d	985	-	0	Graphics/Pokemon/Icons/CHIKORITA.png
 599dc0e8	1024	-	0	Graphics/Pokemon/Icons/CHIMCHAR.png
 5f8b9881	950	-	0	Graphics/Pokemon/Icons/CHIMECHO.png
@@ -15388,7 +15433,7 @@ a9f64b86	821	-	0	Graphics/Pokemon/Icons/MINIOR_3.png
 2c3530ed	5510	0019_002.bin	2508483	Graphics/Pokemon/Icons/MIRAIDON.png
 65fcd4be	1122	-	0	Graphics/Pokemon/Icons/MISDREAVUS.png
 962aff7a	1137	-	0	Graphics/Pokemon/Icons/MISMAGIUS.png
-d3beae52	13915	-	0	Graphics/Pokemon/Icons/MISMAGIUS_1.png
+79cc586c	13342	0022_005.bin	1986502	Graphics/Pokemon/Icons/MISMAGIUS_1.png
 a1b8741d	1164	-	0	Graphics/Pokemon/Icons/MOLTRES.png
 4512b43c	1156	-	0	Graphics/Pokemon/Icons/MONFERNO.png
 251fc2a7	818	-	0	Graphics/Pokemon/Icons/MORELULL.png
@@ -15431,7 +15476,7 @@ efde5705	1006	-	0	Graphics/Pokemon/Icons/NINJASK.png
 a61e7e1c	1080	-	0	Graphics/Pokemon/Icons/NOIBAT.png
 b9fad21d	1050	-	0	Graphics/Pokemon/Icons/NOIVERN.png
 6ffe6396	875	-	0	Graphics/Pokemon/Icons/NOSEPASS.png
-1c30e3ac	14528	-	0	Graphics/Pokemon/Icons/NOSEPASS_1.png
+f9ec1586	14524	0022_005.bin	1999844	Graphics/Pokemon/Icons/NOSEPASS_1.png
 187ae775	914	-	0	Graphics/Pokemon/Icons/NUMEL.png
 4c48d868	1026	-	0	Graphics/Pokemon/Icons/NUZLEAF.png
 311794c0	1588	0019_002.bin	2521916	Graphics/Pokemon/Icons/NYMBLE.png
@@ -15508,14 +15553,14 @@ ce2e5e84	987	-	0	Graphics/Pokemon/Icons/POOCHYENA.png
 40c965c2	839	-	0	Graphics/Pokemon/Icons/POPPLIO.png
 0dba83d4	971	-	0	Graphics/Pokemon/Icons/PORYGON.png
 bb128947	918	-	0	Graphics/Pokemon/Icons/PORYGON2.png
-b5c8b273	13425	0021_004.bin	3235941	Graphics/Pokemon/Icons/PORYGON2_1.png
+c5b08642	13122	0022_005.bin	2014368	Graphics/Pokemon/Icons/PORYGON2_1.png
 70d8540d	1025	-	0	Graphics/Pokemon/Icons/PORYGONZ.png
 bbad36d5	1226	-	0	Graphics/Pokemon/Icons/PRIMARINA.png
 e6293f6b	1053	-	0	Graphics/Pokemon/Icons/PRIMEAPE.png
 ee5391a1	1073	-	0	Graphics/Pokemon/Icons/PRINPLUP.png
 02646e6f	1224	-	0	Graphics/Pokemon/Icons/PROBOPASS.png
 c3c34898	1026	-	0	Graphics/Pokemon/Icons/PSYDUCK.png
-782eef68	10801	-	0	Graphics/Pokemon/Icons/PSYDUCK_1.png
+df346673	10641	0022_005.bin	2027490	Graphics/Pokemon/Icons/PSYDUCK_1.png
 3f32eda8	777	-	0	Graphics/Pokemon/Icons/PUMPKABOO.png
 03107078	974	-	0	Graphics/Pokemon/Icons/PUPITAR.png
 da719e51	1148	-	0	Graphics/Pokemon/Icons/PURRLOIN.png
@@ -15747,7 +15792,7 @@ d9854f0c	1857	-	0	Graphics/Pokemon/Icons/THUNDURUS_1.png
 82a365b5	1300	-	0	Graphics/Pokemon/Icons/THWACKEY.png
 f7692adc	1134	-	0	Graphics/Pokemon/Icons/TIMBURR.png
 decf2d2e	6744	0019_002.bin	2669852	Graphics/Pokemon/Icons/TINGLU.png
-108e3aac	13491	0021_004.bin	3297457	Graphics/Pokemon/Icons/TINGLU_1.png
+161acfe6	13809	0022_005.bin	2038131	Graphics/Pokemon/Icons/TINGLU_1.png
 8b3b3860	1792	0019_002.bin	2676596	Graphics/Pokemon/Icons/TINKATINK.png
 5184782a	8276	0019_002.bin	2678388	Graphics/Pokemon/Icons/TINKATON.png
 dbd273a4	15220	0021_004.bin	3310948	Graphics/Pokemon/Icons/TINKATON_1.png
@@ -15920,7 +15965,7 @@ e32dcbd6	1560	-	0	Graphics/Pokemon/Icons/YANMEGA.png
 3511d636	1145	-	0	Graphics/Pokemon/Icons/YVELTAL.png
 bf5a4e5f	1110	-	0	Graphics/Pokemon/Icons/ZACIAN.png
 d55dcc47	1120	-	0	Graphics/Pokemon/Icons/ZACIAN_1.png
-499b6d6f	12372	0021_004.bin	3374234	Graphics/Pokemon/Icons/ZACIAN_2.png
+e4873e95	12888	0022_005.bin	2051940	Graphics/Pokemon/Icons/ZACIAN_2.png
 5006fad4	1124	-	0	Graphics/Pokemon/Icons/ZAMAZENTA.png
 24fd6d28	1240	-	0	Graphics/Pokemon/Icons/ZAMAZENTA_1.png
 78898aff	1121	-	0	Graphics/Pokemon/Icons/ZANGOOSE.png
@@ -15983,6 +16028,7 @@ dc14b91d	168276	-	0	Graphics/Tilesets/Viciaos_Bind.png
 01d97394	135896	-	0	Graphics/Tilesets/Viciaos_BosqueReal.png
 5b627f23	14336	-	0	Graphics/Tilesets/Viciaos_Conductos.png
 5628c482	68065	-	0	Graphics/Tilesets/Viciaos_Cueva.png
+b190a796	88680	0022_005.bin	2064828	Graphics/Tilesets/Viciaos_Cumbre.png
 94340331	233243	-	0	Graphics/Tilesets/Viciaos_Desierto.png
 0145816f	130119	-	0	Graphics/Tilesets/Viciaos_Discordia_Int.png
 834feb39	154051	-	0	Graphics/Tilesets/Viciaos_Escalada.png
@@ -15999,6 +16045,7 @@ fa7ab8be	52765	-	0	Graphics/Tilesets/Viciaos_Llamas.png
 003ed328	314576	-	0	Graphics/Tilesets/Viciaos_Magnolia.png
 e59893b4	146261	-	0	Graphics/Tilesets/Viciaos_Magnolia_Casas.png
 954bbb83	71342	-	0	Graphics/Tilesets/Viciaos_Magnolia_Interior.png
+fdd4fa5d	35167	0022_005.bin	2153508	Graphics/Tilesets/Viciaos_Minecraft.png
 f48a7a7d	136164	-	0	Graphics/Tilesets/Viciaos_Nave_Int.png
 dd476f82	226451	-	0	Graphics/Tilesets/Viciaos_OP_Int.png
 f7027e7a	190757	-	0	Graphics/Tilesets/Viciaos_OP_Mar.png
@@ -16181,7 +16228,7 @@ bb1a5cea	95050	-	0	Graphics/Trainers/HD_LOL_MAYO.png
 82953db6	62817	-	0	Graphics/Trainers/HD_LOL_ZELING.png
 447c2c1f	54748	-	0	Graphics/Trainers/HD_LUCY_HEARTFILIA.png
 5d22d9c4	67592	-	0	Graphics/Trainers/HD_LUFFY.png
-5dce770a	71252	-	0	Graphics/Trainers/HD_LUKA_MODRIC.png
+b167d5f1	71231	0022_005.bin	2188675	Graphics/Trainers/HD_LUKA_MODRIC.png
 855164f9	55319	-	0	Graphics/Trainers/HD_LUNTUS.png
 b1c1bccf	76317	-	0	Graphics/Trainers/HD_LUX.png
 ea52f524	69706	-	0	Graphics/Trainers/HD_MACAO_CONBOLT.png
@@ -16220,6 +16267,7 @@ b22143a9	114976	-	0	Graphics/Trainers/HD_ORCO_2.png
 617daca7	83586	-	0	Graphics/Trainers/HD_ORCO_4.png
 04d88715	35739	-	0	Graphics/Trainers/HD_PANTHER_LILY.png
 41c12a6c	58766	-	0	Graphics/Trainers/HD_PAULIE.png
+df0eb9a0	158743	0022_005.bin	2259906	Graphics/Trainers/HD_PEDRITO.png
 9b1c0a06	42933	-	0	Graphics/Trainers/HD_PEDRO_SANCHEZ.png
 52620ed0	79069	-	0	Graphics/Trainers/HD_PELL.png
 71c018b3	60581	-	0	Graphics/Trainers/HD_PESADO_DE_LOS_SONIDOS_DE_DISCORD.png
